@@ -54,13 +54,14 @@ make test
 make benchmark-smoke
 ```
 
-Discovery checks `../gafro-{cpp,idris2,rust,julia}` and their nested
+Discovery checks `../gafro-{cpp,idris2,rust,julia,blood}` and their nested
 `gafro-<family>/gafro-<family>` checkout directories, then the Envelope layout
 `egafro-<family>/gafro-<family>`, each relative to this checkout's parent and
 grandparent; the first match wins. Override any location explicitly with
-`CPP_PATH=...`, `IDRIS2_PATH=...`, `RUST_PATH=...`, or `JULIA_PATH=...`; a path
-is available only when its language-specific repository marker is present
-(`Project.toml` for `julia`). The workload manifest and
+`CPP_PATH=...`, `IDRIS2_PATH=...`, `RUST_PATH=...`, `JULIA_PATH=...`, or
+`BLOOD_PATH=...`; a path is available only when its language-specific
+repository marker is present (`Project.toml` for `julia`, `package.blood` for
+`blood`). The workload manifest and
 result schema are versioned under [`contracts/`](contracts/). Capability status
 is one of `supported`, `unsupported`, `unavailable`, or `failed`; every status
 except `supported` requires a reason.
@@ -195,8 +196,26 @@ make benchmark       IMPLEMENTATIONS=julia
 python3 -m benchmark_harness.cli benchmark --profile full --implementations julia
 ```
 
+### Blood adapter
+
+`gafro-blood` also ships its own contract runner, `bench/contract_main.blood`.
+The harness builds it from a `git archive` export of the checkout's `HEAD` in a
+temporary directory, because a Blood package may contain no symbolic links,
+and a working checkout may carry ignored ones. It runs the member's own
+`make bench-build` there, then `bench/contract_main` with the profile, the
+checkout's revision and dirty flag, and the first line of `blood --version`.
+A checkout with uncommitted changes is refused, because the export would not
+contain them. All 19 contract rows are `supported`. `BLOOD_PATH`
+(`--blood-path`) names the checkout and `BLOOD` (`--blood`) the executable;
+the default is `blood`. Details are in [`blood/README.md`](blood/README.md).
+
+```bash
+make benchmark-smoke IMPLEMENTATIONS=blood,rust BLOOD_PATH=../gafro-blood
+make benchmark       IMPLEMENTATIONS=blood,rust BLOOD_PATH=../gafro-blood
+```
+
 Both `benchmark-smoke` and `benchmark` honour `IMPLEMENTATIONS`; their default
-member set is `cpp,idris2,rust,julia`.
+member set is `cpp,idris2,rust,julia,blood`.
 
 ### Spatial inertia workloads
 

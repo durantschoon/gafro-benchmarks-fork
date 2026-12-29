@@ -19,7 +19,7 @@ from .core import (IMPLEMENTATIONS, build_summary_model, parse_idris_version_pin
                    summarize_results, validate_complete_run,
                    validate_heterogeneous_contract, validate_manifest)
 
-MARKERS = {"cpp": "CMakeLists.txt", "idris2": "gafro.ipkg", "rust": "Cargo.toml", "julia": "Project.toml"}
+MARKERS = {"cpp": "CMakeLists.txt", "idris2": "gafro.ipkg", "rust": "Cargo.toml", "julia": "Project.toml", "blood": "package.blood"}
 
 
 def discover(root: Path, family: str, override: str | None) -> dict[str, str]:
@@ -302,6 +302,54 @@ def benchmark_julia(args: argparse.Namespace, root: Path, manifest: dict[str, ob
     return write_bundle(run_dir, "julia", checked, completed.stdout, completed.stderr)
 
 
+BLOOD_DIRTY_REASON = ("gafro-blood checkout has uncommitted changes; the Blood member is built "
+                      "from HEAD and would misreport them")
+
+
+def benchmark_blood(args: argparse.Namespace, root: Path, manifest: dict[str, object], expected_operations: dict[str, int], run_dir: Path) -> Path:
+    """Build gafro-blood's own contract runner from an export of HEAD and run it.
+
+    A Blood package may contain no symbolic links (``blood build`` refuses
+    one anywhere in the package directory, git-ignored or not), so the
+    runner is never built in the checkout itself: ``git archive HEAD`` is
+    extracted into a temporary directory and the member's own
+    ``make bench-build`` runs there, keeping the build flags the member's.
+    The export holds HEAD only, so a dirty checkout is refused rather than
+    measured and reported under a revision it does not match.
+    """
+    found = discover(root, "blood", args.blood_path)
+    if found["status"] != "available":
+        raise SystemExit(found["reason"])
+    implementation_path = Path(found["path"])
+    executable = shutil.which(args.blood)
+    if executable is None:
+        raise SystemExit(f"Blood executable not found: {args.blood}")
+    revision, dirty = repository_identity(implementation_path)
+    if dirty:
+        raise SystemExit(f"{BLOOD_DIRTY_REASON}: {implementation_path}")
+    version_output = subprocess.run([executable, "--version"], check=True, text=True, capture_output=True).stdout
+    version = next((line.strip() for line in version_output.splitlines() if line.strip()), "blood unknown")
+    with tempfile.TemporaryDirectory(prefix="gafro-benchmark-blood-") as directory:
+        export = Path(directory) / "gafro-blood"
+        export.mkdir()
+        archive = subprocess.run(["git", "archive", "--format=tar", "HEAD"], cwd=implementation_path, check=True, capture_output=True)
+        subprocess.run(["tar", "-x", "-C", str(export)], input=archive.stdout, check=True)
+        if not (export / "bench/contract_main.blood").is_file():
+            raise SystemExit(f"gafro-blood checkout has no contract runner: {implementation_path / 'bench/contract_main.blood'}")
+        subprocess.run(["make", "-C", str(export), "bench-build", f"BLOOD={executable}"], check=True)
+        completed = subprocess.run(
+            [
+                str(export / "bench/contract_main"), "--profile", args.profile,
+                "--revision", revision, "--dirty", str(dirty).lower(), "--compiler", version,
+            ],
+            cwd=export, check=True, text=True, capture_output=True,
+        )
+    preserve_adapter_output(run_dir, "blood", completed.stdout, completed.stderr)
+    bundle = parse_json(completed.stdout)
+    checked = validate_complete_run(manifest, complete_adapter_results(manifest, bundle.get("results", []), "blood"), "blood", expected_operations=expected_operations)
+    return write_bundle(run_dir, "blood", checked, completed.stdout, completed.stderr)
+
+
 def create_run_directory(root: Path) -> tuple[str, Path]:
     base = root / "results" / "runs"
     base.mkdir(parents=True, exist_ok=True)
@@ -362,7 +410,7 @@ def benchmark(args: argparse.Namespace, root: Path) -> int:
         "paths": {family: getattr(args, f"{family}_path") for family in IMPLEMENTATIONS},
         "cpp_build_path": args.cpp_build_path, "cpp_compiler": args.cpp_compiler,
         "idris2_compiler": args.idris2_compiler, "idris2_backend": args.idris2_backend,
-        "cargo": args.cargo, "rustc": args.rustc, "julia": args.julia,
+        "cargo": args.cargo, "rustc": args.rustc, "julia": args.julia, "blood": args.blood,
     }
     (run_dir / "runner-config.json").write_text(json.dumps(config, indent=2, sort_keys=True) + "\n")
     host = {"system": platform.system(), "release": platform.release(), "machine": platform.machine(), "python": platform.python_version()}
@@ -383,6 +431,8 @@ def benchmark(args: argparse.Namespace, root: Path) -> int:
             destinations.append(benchmark_rust(args, root, manifest, expected_by_workload, run_dir))
         if "julia" in requested:
             destinations.append(benchmark_julia(args, root, manifest, expected_by_workload, run_dir))
+        if "blood" in requested:
+            destinations.append(benchmark_blood(args, root, manifest, expected_by_workload, run_dir))
         publish_report(run_dir, manifest, run_id)
     except (Exception, SystemExit) as exc:
         (run_dir / "diagnostic.txt").write_text(f"{type(exc).__name__}: {exc}\n")
@@ -405,6 +455,7 @@ def parser() -> argparse.ArgumentParser:
     result.add_argument("--cargo", default="cargo")
     result.add_argument("--rustc", default="rustc")
     result.add_argument("--julia", default="julia")
+    result.add_argument("--blood", default="blood")
     result.add_argument("--implementations", default="cpp")
     result.add_argument("--profile", choices=("smoke", "full"), default="full")
     result.add_argument("--operation", default="batch_point_transform")

@@ -13,7 +13,7 @@ from typing import Any
 SCHEMA_VERSION = "gafro-benchmark-result/v1"
 MANIFEST_VERSION = "gafro-benchmark-workloads/v1"
 STATUSES = frozenset({"supported", "unsupported", "unavailable", "failed"})
-IMPLEMENTATIONS = ("cpp", "idris2", "rust", "julia")
+IMPLEMENTATIONS = ("cpp", "idris2", "rust", "julia", "blood")
 HETEROGENEOUS_VERSION = "gafro-benchmark-heterogeneous/v1"
 SCALAR_TYPES = frozenset({"fp32", "fp64"})
 TIMING_SCOPES = frozenset({
@@ -510,7 +510,7 @@ def build_summary_model(
 
 def render_summary_markdown(model: Mapping[str, Any]) -> str:
     """Render a deterministic human report from a summary model."""
-    display_names = {"cpp": "C++", "idris2": "Idris 2", "rust": "Rust", "julia": "Julia"}
+    display_names = {"cpp": "C++", "idris2": "Idris 2", "rust": "Rust", "julia": "Julia", "blood": "Blood"}
     header_cells = " | ".join(display_names.get(family, family) for family in IMPLEMENTATIONS)
     header_rule = " | ".join("---:" for _ in IMPLEMENTATIONS)
     lines = [

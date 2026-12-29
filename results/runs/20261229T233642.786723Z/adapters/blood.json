@@ -1,0 +1,965 @@
+{
+  "results": [
+    {
+      "host": {
+        "alignment": "native",
+        "allocation": "excluded",
+        "batch_size": 16,
+        "clock": "std.perf.now_ns",
+        "layout": "structure-of-arrays",
+        "machine": "arm64",
+        "output_validation": "all_lanes",
+        "packing": "excluded",
+        "simd": "none",
+        "system": "Darwin",
+        "threads": 1
+      },
+      "implementation": {
+        "backend": "cpu-release",
+        "compiler": "blood 0.0.26 (#26b18274, store vintage #33f2e756)",
+        "dirty": false,
+        "family": "blood",
+        "flags": [
+          "profile: release",
+          "opt: 3",
+          "lto: off",
+          "overflow: trap",
+          "cpu: default"
+        ],
+        "name": "gafro-blood",
+        "repository_revision": "038d76e93419fda361f987af5edc133c393b5b3e"
+      },
+      "operations_per_sample": 16384,
+      "oracle": {
+        "value": 1.0
+      },
+      "reason": "",
+      "sample_durations_ns": [
+        121334,
+        124041,
+        124084,
+        113416,
+        123792,
+        124000,
+        124042,
+        114875,
+        122542,
+        124042,
+        125333,
+        117500,
+        124000,
+        124083,
+        132959
+      ],
+      "schema_version": "gafro-benchmark-result/v1",
+      "status": "supported",
+      "warmup_operations": 4096,
+      "workload_id": "batch_motor_composition/f64/n16/scalar_lane0"
+    },
+    {
+      "host": {
+        "alignment": "native",
+        "allocation": "excluded",
+        "batch_size": 256,
+        "clock": "std.perf.now_ns",
+        "layout": "structure-of-arrays",
+        "machine": "arm64",
+        "output_validation": "all_lanes",
+        "packing": "excluded",
+        "simd": "none",
+        "system": "Darwin",
+        "threads": 1
+      },
+      "implementation": {
+        "backend": "cpu-release",
+        "compiler": "blood 0.0.26 (#26b18274, store vintage #33f2e756)",
+        "dirty": false,
+        "family": "blood",
+        "flags": [
+          "profile: release",
+          "opt: 3",
+          "lto: off",
+          "overflow: trap",
+          "cpu: default"
+        ],
+        "name": "gafro-blood",
+        "repository_revision": "038d76e93419fda361f987af5edc133c393b5b3e"
+      },
+      "operations_per_sample": 16384,
+      "oracle": {
+        "value": 1.0
+      },
+      "reason": "",
+      "sample_durations_ns": [
+        109875,
+        118500,
+        118459,
+        118416,
+        112000,
+        118375,
+        118375,
+        118334,
+        113417,
+        116875,
+        118333,
+        118333,
+        116541,
+        113625,
+        118417
+      ],
+      "schema_version": "gafro-benchmark-result/v1",
+      "status": "supported",
+      "warmup_operations": 4096,
+      "workload_id": "batch_motor_composition/f64/n256/scalar_lane0"
+    },
+    {
+      "host": {
+        "alignment": "native",
+        "allocation": "excluded",
+        "batch_size": 4096,
+        "clock": "std.perf.now_ns",
+        "layout": "structure-of-arrays",
+        "machine": "arm64",
+        "output_validation": "all_lanes",
+        "packing": "excluded",
+        "simd": "none",
+        "system": "Darwin",
+        "threads": 1
+      },
+      "implementation": {
+        "backend": "cpu-release",
+        "compiler": "blood 0.0.26 (#26b18274, store vintage #33f2e756)",
+        "dirty": false,
+        "family": "blood",
+        "flags": [
+          "profile: release",
+          "opt: 3",
+          "lto: off",
+          "overflow: trap",
+          "cpu: default"
+        ],
+        "name": "gafro-blood",
+        "repository_revision": "038d76e93419fda361f987af5edc133c393b5b3e"
+      },
+      "operations_per_sample": 16384,
+      "oracle": {
+        "value": 1.0
+      },
+      "reason": "",
+      "sample_durations_ns": [
+        534333,
+        527709,
+        546625,
+        518375,
+        547458,
+        518083,
+        547792,
+        515250,
+        521041,
+        546167,
+        521250,
+        522542,
+        542916,
+        530500,
+        536542
+      ],
+      "schema_version": "gafro-benchmark-result/v1",
+      "status": "supported",
+      "warmup_operations": 4096,
+      "workload_id": "batch_motor_composition/f64/n4096/scalar_lane0"
+    },
+    {
+      "host": {
+        "alignment": "native",
+        "allocation": "excluded",
+        "batch_size": 16,
+        "clock": "std.perf.now_ns",
+        "layout": "structure-of-arrays",
+        "machine": "arm64",
+        "output_validation": "all_lanes",
+        "packing": "excluded",
+        "simd": "none",
+        "system": "Darwin",
+        "threads": 1
+      },
+      "implementation": {
+        "backend": "cpu-release",
+        "compiler": "blood 0.0.26 (#26b18274, store vintage #33f2e756)",
+        "dirty": false,
+        "family": "blood",
+        "flags": [
+          "profile: release",
+          "opt: 3",
+          "lto: off",
+          "overflow: trap",
+          "cpu: default"
+        ],
+        "name": "gafro-blood",
+        "repository_revision": "038d76e93419fda361f987af5edc133c393b5b3e"
+      },
+      "operations_per_sample": 16384,
+      "oracle": {
+        "value": 3.5
+      },
+      "reason": "",
+      "sample_durations_ns": [
+        124083,
+        124083,
+        133042,
+        137000,
+        129750,
+        124167,
+        124042,
+        125125,
+        124125,
+        124041,
+        124167,
+        124125,
+        124083,
+        124042,
+        124125
+      ],
+      "schema_version": "gafro-benchmark-result/v1",
+      "status": "supported",
+      "warmup_operations": 4096,
+      "workload_id": "batch_point_transform/f64/n16/e1_lane0"
+    },
+    {
+      "host": {
+        "alignment": "native",
+        "allocation": "excluded",
+        "batch_size": 256,
+        "clock": "std.perf.now_ns",
+        "layout": "structure-of-arrays",
+        "machine": "arm64",
+        "output_validation": "all_lanes",
+        "packing": "excluded",
+        "simd": "none",
+        "system": "Darwin",
+        "threads": 1
+      },
+      "implementation": {
+        "backend": "cpu-release",
+        "compiler": "blood 0.0.26 (#26b18274, store vintage #33f2e756)",
+        "dirty": false,
+        "family": "blood",
+        "flags": [
+          "profile: release",
+          "opt: 3",
+          "lto: off",
+          "overflow: trap",
+          "cpu: default"
+        ],
+        "name": "gafro-blood",
+        "repository_revision": "038d76e93419fda361f987af5edc133c393b5b3e"
+      },
+      "operations_per_sample": 16384,
+      "oracle": {
+        "value": 3.5
+      },
+      "reason": "",
+      "sample_durations_ns": [
+        123958,
+        124000,
+        123958,
+        123959,
+        124041,
+        124083,
+        124000,
+        124000,
+        124042,
+        123958,
+        124042,
+        135125,
+        136917,
+        125416,
+        124084
+      ],
+      "schema_version": "gafro-benchmark-result/v1",
+      "status": "supported",
+      "warmup_operations": 4096,
+      "workload_id": "batch_point_transform/f64/n256/e1_lane0"
+    },
+    {
+      "host": {
+        "alignment": "native",
+        "allocation": "excluded",
+        "batch_size": 4096,
+        "clock": "std.perf.now_ns",
+        "layout": "structure-of-arrays",
+        "machine": "arm64",
+        "output_validation": "all_lanes",
+        "packing": "excluded",
+        "simd": "none",
+        "system": "Darwin",
+        "threads": 1
+      },
+      "implementation": {
+        "backend": "cpu-release",
+        "compiler": "blood 0.0.26 (#26b18274, store vintage #33f2e756)",
+        "dirty": false,
+        "family": "blood",
+        "flags": [
+          "profile: release",
+          "opt: 3",
+          "lto: off",
+          "overflow: trap",
+          "cpu: default"
+        ],
+        "name": "gafro-blood",
+        "repository_revision": "038d76e93419fda361f987af5edc133c393b5b3e"
+      },
+      "operations_per_sample": 16384,
+      "oracle": {
+        "value": 3.5
+      },
+      "reason": "",
+      "sample_durations_ns": [
+        124666,
+        128500,
+        124167,
+        126292,
+        129292,
+        127000,
+        124250,
+        124208,
+        135625,
+        145708,
+        124167,
+        124291,
+        130209,
+        124250,
+        124209
+      ],
+      "schema_version": "gafro-benchmark-result/v1",
+      "status": "supported",
+      "warmup_operations": 4096,
+      "workload_id": "batch_point_transform/f64/n4096/e1_lane0"
+    },
+    {
+      "host": {
+        "clock": "std.perf.now_ns",
+        "machine": "arm64",
+        "system": "Darwin"
+      },
+      "implementation": {
+        "backend": "cpu-release",
+        "compiler": "blood 0.0.26 (#26b18274, store vintage #33f2e756)",
+        "dirty": false,
+        "family": "blood",
+        "flags": [
+          "profile: release",
+          "opt: 3",
+          "lto: off",
+          "overflow: trap",
+          "cpu: default"
+        ],
+        "name": "gafro-blood",
+        "repository_revision": "038d76e93419fda361f987af5edc133c393b5b3e"
+      },
+      "operations_per_sample": 10000,
+      "oracle": {
+        "value": 1.0
+      },
+      "reason": "",
+      "sample_durations_ns": [
+        5630542,
+        5650583,
+        5497167,
+        5642291,
+        5488250,
+        5488125,
+        5512209,
+        5486250,
+        5496916,
+        5513167,
+        5495000,
+        5497333,
+        5496875,
+        5497084,
+        5496209
+      ],
+      "schema_version": "gafro-benchmark-result/v1",
+      "status": "supported",
+      "warmup_operations": 1000,
+      "workload_id": "dense_geometric_product/f64/orthogonal"
+    },
+    {
+      "host": {
+        "clock": "std.perf.now_ns",
+        "machine": "arm64",
+        "system": "Darwin"
+      },
+      "implementation": {
+        "backend": "cpu-release",
+        "compiler": "blood 0.0.26 (#26b18274, store vintage #33f2e756)",
+        "dirty": false,
+        "family": "blood",
+        "flags": [
+          "profile: release",
+          "opt: 3",
+          "lto: off",
+          "overflow: trap",
+          "cpu: default"
+        ],
+        "name": "gafro-blood",
+        "repository_revision": "038d76e93419fda361f987af5edc133c393b5b3e"
+      },
+      "operations_per_sample": 10000,
+      "oracle": {
+        "value": 1.0
+      },
+      "reason": "",
+      "sample_durations_ns": [
+        5873333,
+        5918667,
+        5935000,
+        5775459,
+        5806333,
+        5765375,
+        5751875,
+        5726000,
+        5722167,
+        5731917,
+        5718250,
+        5737292,
+        5783708,
+        5833875,
+        5890542
+      ],
+      "schema_version": "gafro-benchmark-result/v1",
+      "status": "supported",
+      "warmup_operations": 1000,
+      "workload_id": "dense_geometric_product/f64/orthogonal_conversion"
+    },
+    {
+      "host": {
+        "clock": "std.perf.now_ns",
+        "machine": "arm64",
+        "system": "Darwin"
+      },
+      "implementation": {
+        "backend": "cpu-release",
+        "compiler": "blood 0.0.26 (#26b18274, store vintage #33f2e756)",
+        "dirty": false,
+        "family": "blood",
+        "flags": [
+          "profile: release",
+          "opt: 3",
+          "lto: off",
+          "overflow: trap",
+          "cpu: default"
+        ],
+        "name": "gafro-blood",
+        "repository_revision": "038d76e93419fda361f987af5edc133c393b5b3e"
+      },
+      "operations_per_sample": 10000,
+      "oracle": {
+        "value": 1.0
+      },
+      "reason": "",
+      "sample_durations_ns": [
+        7454291,
+        6908958,
+        6647583,
+        6806417,
+        6796333,
+        6821709,
+        6851208,
+        6858792,
+        6840125,
+        6834416,
+        6862167,
+        6841416,
+        6831292,
+        6819833,
+        6842458
+      ],
+      "schema_version": "gafro-benchmark-result/v1",
+      "status": "supported",
+      "warmup_operations": 1000,
+      "workload_id": "dense_geometric_product/f64/scalar"
+    },
+    {
+      "host": {
+        "clock": "std.perf.now_ns",
+        "machine": "arm64",
+        "system": "Darwin"
+      },
+      "implementation": {
+        "backend": "cpu-release",
+        "compiler": "blood 0.0.26 (#26b18274, store vintage #33f2e756)",
+        "dirty": false,
+        "family": "blood",
+        "flags": [
+          "profile: release",
+          "opt: 3",
+          "lto: off",
+          "overflow: trap",
+          "cpu: default"
+        ],
+        "name": "gafro-blood",
+        "repository_revision": "038d76e93419fda361f987af5edc133c393b5b3e"
+      },
+      "operations_per_sample": 10000,
+      "oracle": {
+        "value": 1.0
+      },
+      "reason": "",
+      "sample_durations_ns": [
+        496792,
+        516333,
+        495500,
+        491209,
+        516583,
+        490750,
+        510333,
+        513042,
+        513041,
+        513084,
+        513000,
+        513042,
+        513042,
+        513084,
+        514375
+      ],
+      "schema_version": "gafro-benchmark-result/v1",
+      "status": "supported",
+      "warmup_operations": 1000,
+      "workload_id": "motor_composition_gp/f64/scalar"
+    },
+    {
+      "host": {
+        "clock": "std.perf.now_ns",
+        "machine": "arm64",
+        "system": "Darwin"
+      },
+      "implementation": {
+        "backend": "cpu-release",
+        "compiler": "blood 0.0.26 (#26b18274, store vintage #33f2e756)",
+        "dirty": false,
+        "family": "blood",
+        "flags": [
+          "profile: release",
+          "opt: 3",
+          "lto: off",
+          "overflow: trap",
+          "cpu: default"
+        ],
+        "name": "gafro-blood",
+        "repository_revision": "038d76e93419fda361f987af5edc133c393b5b3e"
+      },
+      "operations_per_sample": 10000,
+      "oracle": {
+        "value": 1.0
+      },
+      "reason": "",
+      "sample_durations_ns": [
+        422291,
+        401459,
+        398750,
+        398750,
+        415625,
+        407541,
+        398834,
+        398750,
+        424375,
+        398875,
+        398792,
+        400000,
+        398875,
+        424208,
+        398750
+      ],
+      "schema_version": "gafro-benchmark-result/v1",
+      "status": "supported",
+      "warmup_operations": 1000,
+      "workload_id": "point_pair_outer_product/f64/e12"
+    },
+    {
+      "host": {
+        "clock": "std.perf.now_ns",
+        "machine": "arm64",
+        "system": "Darwin"
+      },
+      "implementation": {
+        "backend": "cpu-release",
+        "compiler": "blood 0.0.26 (#26b18274, store vintage #33f2e756)",
+        "dirty": false,
+        "family": "blood",
+        "flags": [
+          "profile: release",
+          "opt: 3",
+          "lto: off",
+          "overflow: trap",
+          "cpu: default"
+        ],
+        "name": "gafro-blood",
+        "repository_revision": "038d76e93419fda361f987af5edc133c393b5b3e"
+      },
+      "operations_per_sample": 10000,
+      "oracle": {
+        "value": -1.4142135623730951
+      },
+      "reason": "",
+      "sample_durations_ns": [
+        1478959,
+        1450291,
+        1453292,
+        1448000,
+        1433667,
+        1460541,
+        1442042,
+        1463333,
+        1436792,
+        1465166,
+        1466250,
+        1458542,
+        1451708,
+        1465625,
+        1432458
+      ],
+      "schema_version": "gafro-benchmark-result/v1",
+      "status": "supported",
+      "warmup_operations": 1000,
+      "workload_id": "robotics_forward_kinematics_2r/f64/motor_checksum"
+    },
+    {
+      "host": {
+        "clock": "std.perf.now_ns",
+        "machine": "arm64",
+        "system": "Darwin"
+      },
+      "implementation": {
+        "backend": "cpu-release",
+        "compiler": "blood 0.0.26 (#26b18274, store vintage #33f2e756)",
+        "dirty": false,
+        "family": "blood",
+        "flags": [
+          "profile: release",
+          "opt: 3",
+          "lto: off",
+          "overflow: trap",
+          "cpu: default"
+        ],
+        "name": "gafro-blood",
+        "repository_revision": "038d76e93419fda361f987af5edc133c393b5b3e"
+      },
+      "operations_per_sample": 10000,
+      "oracle": {
+        "value": 5.0
+      },
+      "reason": "",
+      "sample_durations_ns": [
+        6007125,
+        6017750,
+        5985542,
+        5975875,
+        5992500,
+        5968625,
+        5976334,
+        5965625,
+        5978041,
+        5966542,
+        6000958,
+        5970875,
+        5976042,
+        5954625,
+        5959459
+      ],
+      "schema_version": "gafro-benchmark-result/v1",
+      "status": "supported",
+      "warmup_operations": 1000,
+      "workload_id": "robotics_geometric_jacobian_2r/f64/base_checksum"
+    },
+    {
+      "host": {
+        "clock": "std.perf.now_ns",
+        "machine": "arm64",
+        "system": "Darwin"
+      },
+      "implementation": {
+        "backend": "cpu-release",
+        "compiler": "blood 0.0.26 (#26b18274, store vintage #33f2e756)",
+        "dirty": false,
+        "family": "blood",
+        "flags": [
+          "profile: release",
+          "opt: 3",
+          "lto: off",
+          "overflow: trap",
+          "cpu: default"
+        ],
+        "name": "gafro-blood",
+        "repository_revision": "038d76e93419fda361f987af5edc133c393b5b3e"
+      },
+      "operations_per_sample": 10000,
+      "oracle": {
+        "value": 0.7071067811865476
+      },
+      "reason": "",
+      "sample_durations_ns": [
+        65375,
+        65292,
+        65333,
+        65167,
+        71583,
+        71875,
+        71917,
+        70750,
+        65083,
+        65125,
+        65083,
+        67458,
+        71917,
+        71916,
+        71875
+      ],
+      "schema_version": "gafro-benchmark-result/v1",
+      "status": "supported",
+      "warmup_operations": 1000,
+      "workload_id": "rotor_construction/f64/scalar"
+    },
+    {
+      "host": {
+        "clock": "std.perf.now_ns",
+        "machine": "arm64",
+        "system": "Darwin"
+      },
+      "implementation": {
+        "backend": "cpu-release",
+        "compiler": "blood 0.0.26 (#26b18274, store vintage #33f2e756)",
+        "dirty": false,
+        "family": "blood",
+        "flags": [
+          "profile: release",
+          "opt: 3",
+          "lto: off",
+          "overflow: trap",
+          "cpu: default"
+        ],
+        "name": "gafro-blood",
+        "repository_revision": "038d76e93419fda361f987af5edc133c393b5b3e"
+      },
+      "operations_per_sample": 10000,
+      "oracle": {
+        "value": 3.5
+      },
+      "reason": "",
+      "sample_durations_ns": [
+        2347417,
+        2353333,
+        2333875,
+        2351417,
+        2352500,
+        2346292,
+        2353666,
+        2302625,
+        2342667,
+        2335875,
+        2329417,
+        2300791,
+        2318292,
+        2326500,
+        2314083
+      ],
+      "schema_version": "gafro-benchmark-result/v1",
+      "status": "supported",
+      "warmup_operations": 1000,
+      "workload_id": "sandwich_point_transform/f64/e1"
+    },
+    {
+      "host": {
+        "clock": "std.perf.now_ns",
+        "machine": "arm64",
+        "system": "Darwin"
+      },
+      "implementation": {
+        "backend": "cpu-release",
+        "compiler": "blood 0.0.26 (#26b18274, store vintage #33f2e756)",
+        "dirty": false,
+        "family": "blood",
+        "flags": [
+          "profile: release",
+          "opt: 3",
+          "lto: off",
+          "overflow: trap",
+          "cpu: default"
+        ],
+        "name": "gafro-blood",
+        "repository_revision": "038d76e93419fda361f987af5edc133c393b5b3e"
+      },
+      "operations_per_sample": 10000,
+      "oracle": {
+        "value": 12.324
+      },
+      "reason": "",
+      "sample_durations_ns": [
+        61000,
+        60750,
+        60708,
+        60500,
+        60333,
+        68667,
+        67750,
+        60041,
+        59834,
+        60083,
+        60083,
+        59875,
+        60250,
+        59958,
+        60042
+      ],
+      "schema_version": "gafro-benchmark-result/v1",
+      "status": "supported",
+      "warmup_operations": 1000,
+      "workload_id": "spatial_inertia_action/f64/full_tensor_wrench_checksum"
+    },
+    {
+      "host": {
+        "clock": "std.perf.now_ns",
+        "machine": "arm64",
+        "system": "Darwin"
+      },
+      "implementation": {
+        "backend": "cpu-release",
+        "compiler": "blood 0.0.26 (#26b18274, store vintage #33f2e756)",
+        "dirty": false,
+        "family": "blood",
+        "flags": [
+          "profile: release",
+          "opt: 3",
+          "lto: off",
+          "overflow: trap",
+          "cpu: default"
+        ],
+        "name": "gafro-blood",
+        "repository_revision": "038d76e93419fda361f987af5edc133c393b5b3e"
+      },
+      "operations_per_sample": 10000,
+      "oracle": {
+        "value": 12.33
+      },
+      "reason": "",
+      "sample_durations_ns": [
+        49042,
+        48916,
+        49000,
+        48917,
+        49000,
+        48958,
+        48958,
+        48875,
+        48959,
+        48833,
+        48958,
+        48959,
+        48958,
+        48958,
+        48958
+      ],
+      "schema_version": "gafro-benchmark-result/v1",
+      "status": "supported",
+      "warmup_operations": 1000,
+      "workload_id": "spatial_inertia_action/f64/wrench_checksum"
+    },
+    {
+      "host": {
+        "clock": "std.perf.now_ns",
+        "machine": "arm64",
+        "system": "Darwin"
+      },
+      "implementation": {
+        "backend": "cpu-release",
+        "compiler": "blood 0.0.26 (#26b18274, store vintage #33f2e756)",
+        "dirty": false,
+        "family": "blood",
+        "flags": [
+          "profile: release",
+          "opt: 3",
+          "lto: off",
+          "overflow: trap",
+          "cpu: default"
+        ],
+        "name": "gafro-blood",
+        "repository_revision": "038d76e93419fda361f987af5edc133c393b5b3e"
+      },
+      "operations_per_sample": 10000,
+      "oracle": {
+        "value": 2.0
+      },
+      "reason": "",
+      "sample_durations_ns": [
+        4248125,
+        4247208,
+        4234167,
+        4234834,
+        4224000,
+        4232959,
+        4218500,
+        4239917,
+        4219333,
+        4237750,
+        4240167,
+        4257375,
+        4221041,
+        4232209,
+        4223791
+      ],
+      "schema_version": "gafro-benchmark-result/v1",
+      "status": "supported",
+      "warmup_operations": 1000,
+      "workload_id": "spatial_inertia_transform/f64/e01_mass"
+    },
+    {
+      "host": {
+        "clock": "std.perf.now_ns",
+        "machine": "arm64",
+        "system": "Darwin"
+      },
+      "implementation": {
+        "backend": "cpu-release",
+        "compiler": "blood 0.0.26 (#26b18274, store vintage #33f2e756)",
+        "dirty": false,
+        "family": "blood",
+        "flags": [
+          "profile: release",
+          "opt: 3",
+          "lto: off",
+          "overflow: trap",
+          "cpu: default"
+        ],
+        "name": "gafro-blood",
+        "repository_revision": "038d76e93419fda361f987af5edc133c393b5b3e"
+      },
+      "operations_per_sample": 10000,
+      "oracle": {
+        "value": -0.5
+      },
+      "reason": "",
+      "sample_durations_ns": [
+        6583,
+        6250,
+        6042,
+        6000,
+        5958,
+        6000,
+        5916,
+        6000,
+        5958,
+        6042,
+        5958,
+        5959,
+        5875,
+        5959,
+        5916
+      ],
+      "schema_version": "gafro-benchmark-result/v1",
+      "status": "supported",
+      "warmup_operations": 1000,
+      "workload_id": "translator_construction/f64/e1i"
+    }
+  ],
+  "schema_version": "gafro-benchmark-bundle/v1"
+}

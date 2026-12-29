@@ -1,0 +1,23 @@
+{
+  "blood": "blood",
+  "cargo": "cargo",
+  "cpp_build_path": null,
+  "cpp_compiler": null,
+  "idris2_backend": "chez",
+  "idris2_compiler": "idris2",
+  "implementations": [
+    "blood",
+    "rust"
+  ],
+  "julia": "julia",
+  "paths": {
+    "blood": "/Users/durant/Repos/enveloped/egafro-blood/gafro-blood",
+    "cpp": null,
+    "idris2": null,
+    "julia": null,
+    "rust": "/Users/durant/Repos/enveloped/egafro-rust/gafro-rust/projects/gafro"
+  },
+  "profile": "smoke",
+  "run_id": "20261229T233629.308985Z",
+  "rustc": "rustc"
+}
