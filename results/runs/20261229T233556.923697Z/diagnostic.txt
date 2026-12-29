@@ -1,1 +1,0 @@
-CalledProcessError: Command ['/Users/durant/.cargo/bin/cargo', 'generate-lockfile', '--offline'] returned non-zero exit status 101.
