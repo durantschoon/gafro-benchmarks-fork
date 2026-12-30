@@ -1,0 +1,958 @@
+{
+  "results": [
+    {
+      "host": {
+        "alignment": "native",
+        "allocation": "excluded",
+        "batch_size": 16,
+        "clock": "std::time::Instant",
+        "layout": "structure-of-arrays",
+        "machine": "arm64",
+        "output_validation": "all_lanes",
+        "packing": "excluded",
+        "simd": "compiler-target",
+        "system": "Darwin",
+        "threads": 1
+      },
+      "implementation": {
+        "backend": "cpu-release",
+        "compiler": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+        "dirty": true,
+        "family": "rust",
+        "flags": [
+          "target: aarch64-apple-darwin",
+          "features: default",
+          "profile: release",
+          "codegen-units: 1",
+          "lto: fat",
+          "RUSTFLAGS: none"
+        ],
+        "name": "gafro-rust",
+        "repository_revision": "7b72e5f5595d89a7e453dbbe71b15217aa42ab7a"
+      },
+      "operations_per_sample": 16384,
+      "oracle": {
+        "value": 1
+      },
+      "reason": "",
+      "sample_durations_ns": [
+        60167,
+        65250,
+        66541,
+        66542,
+        66708,
+        61167,
+        60209,
+        60541,
+        60625,
+        66459,
+        66667,
+        66583,
+        66542,
+        61000,
+        60250
+      ],
+      "schema_version": "gafro-benchmark-result/v1",
+      "status": "supported",
+      "warmup_operations": 4096,
+      "workload_id": "batch_motor_composition/f64/n16/scalar_lane0"
+    },
+    {
+      "host": {
+        "alignment": "native",
+        "allocation": "excluded",
+        "batch_size": 256,
+        "clock": "std::time::Instant",
+        "layout": "structure-of-arrays",
+        "machine": "arm64",
+        "output_validation": "all_lanes",
+        "packing": "excluded",
+        "simd": "compiler-target",
+        "system": "Darwin",
+        "threads": 1
+      },
+      "implementation": {
+        "backend": "cpu-release",
+        "compiler": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+        "dirty": true,
+        "family": "rust",
+        "flags": [
+          "target: aarch64-apple-darwin",
+          "features: default",
+          "profile: release",
+          "codegen-units: 1",
+          "lto: fat",
+          "RUSTFLAGS: none"
+        ],
+        "name": "gafro-rust",
+        "repository_revision": "7b72e5f5595d89a7e453dbbe71b15217aa42ab7a"
+      },
+      "operations_per_sample": 16384,
+      "oracle": {
+        "value": 1
+      },
+      "reason": "",
+      "sample_durations_ns": [
+        63208,
+        63750,
+        67834,
+        70458,
+        70542,
+        64916,
+        64375,
+        64375,
+        64250,
+        64291,
+        69042,
+        71708,
+        71250,
+        65041,
+        65000
+      ],
+      "schema_version": "gafro-benchmark-result/v1",
+      "status": "supported",
+      "warmup_operations": 4096,
+      "workload_id": "batch_motor_composition/f64/n256/scalar_lane0"
+    },
+    {
+      "host": {
+        "alignment": "native",
+        "allocation": "excluded",
+        "batch_size": 4096,
+        "clock": "std::time::Instant",
+        "layout": "structure-of-arrays",
+        "machine": "arm64",
+        "output_validation": "all_lanes",
+        "packing": "excluded",
+        "simd": "compiler-target",
+        "system": "Darwin",
+        "threads": 1
+      },
+      "implementation": {
+        "backend": "cpu-release",
+        "compiler": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+        "dirty": true,
+        "family": "rust",
+        "flags": [
+          "target: aarch64-apple-darwin",
+          "features: default",
+          "profile: release",
+          "codegen-units: 1",
+          "lto: fat",
+          "RUSTFLAGS: none"
+        ],
+        "name": "gafro-rust",
+        "repository_revision": "7b72e5f5595d89a7e453dbbe71b15217aa42ab7a"
+      },
+      "operations_per_sample": 16384,
+      "oracle": {
+        "value": 1
+      },
+      "reason": "",
+      "sample_durations_ns": [
+        111375,
+        107417,
+        103208,
+        103042,
+        103334,
+        110417,
+        103333,
+        112667,
+        109250,
+        105042,
+        113000,
+        105584,
+        118584,
+        100417,
+        109250
+      ],
+      "schema_version": "gafro-benchmark-result/v1",
+      "status": "supported",
+      "warmup_operations": 4096,
+      "workload_id": "batch_motor_composition/f64/n4096/scalar_lane0"
+    },
+    {
+      "host": {
+        "alignment": "native",
+        "allocation": "excluded",
+        "batch_size": 16,
+        "clock": "std::time::Instant",
+        "layout": "structure-of-arrays",
+        "machine": "arm64",
+        "output_validation": "all_lanes",
+        "packing": "excluded",
+        "simd": "compiler-target",
+        "system": "Darwin",
+        "threads": 1
+      },
+      "implementation": {
+        "backend": "cpu-release",
+        "compiler": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+        "dirty": true,
+        "family": "rust",
+        "flags": [
+          "target: aarch64-apple-darwin",
+          "features: default",
+          "profile: release",
+          "codegen-units: 1",
+          "lto: fat",
+          "RUSTFLAGS: none"
+        ],
+        "name": "gafro-rust",
+        "repository_revision": "7b72e5f5595d89a7e453dbbe71b15217aa42ab7a"
+      },
+      "operations_per_sample": 16384,
+      "oracle": {
+        "value": 3.5
+      },
+      "reason": "",
+      "sample_durations_ns": [
+        17208,
+        17000,
+        17041,
+        17000,
+        16958,
+        17000,
+        17042,
+        17042,
+        17000,
+        16958,
+        17083,
+        17083,
+        17000,
+        16917,
+        17000
+      ],
+      "schema_version": "gafro-benchmark-result/v1",
+      "status": "supported",
+      "warmup_operations": 4096,
+      "workload_id": "batch_point_transform/f64/n16/e1_lane0"
+    },
+    {
+      "host": {
+        "alignment": "native",
+        "allocation": "excluded",
+        "batch_size": 256,
+        "clock": "std::time::Instant",
+        "layout": "structure-of-arrays",
+        "machine": "arm64",
+        "output_validation": "all_lanes",
+        "packing": "excluded",
+        "simd": "compiler-target",
+        "system": "Darwin",
+        "threads": 1
+      },
+      "implementation": {
+        "backend": "cpu-release",
+        "compiler": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+        "dirty": true,
+        "family": "rust",
+        "flags": [
+          "target: aarch64-apple-darwin",
+          "features: default",
+          "profile: release",
+          "codegen-units: 1",
+          "lto: fat",
+          "RUSTFLAGS: none"
+        ],
+        "name": "gafro-rust",
+        "repository_revision": "7b72e5f5595d89a7e453dbbe71b15217aa42ab7a"
+      },
+      "operations_per_sample": 16384,
+      "oracle": {
+        "value": 3.5
+      },
+      "reason": "",
+      "sample_durations_ns": [
+        17917,
+        17958,
+        17917,
+        17958,
+        17958,
+        17917,
+        17875,
+        17916,
+        17917,
+        17916,
+        18000,
+        17958,
+        17917,
+        17875,
+        17916
+      ],
+      "schema_version": "gafro-benchmark-result/v1",
+      "status": "supported",
+      "warmup_operations": 4096,
+      "workload_id": "batch_point_transform/f64/n256/e1_lane0"
+    },
+    {
+      "host": {
+        "alignment": "native",
+        "allocation": "excluded",
+        "batch_size": 4096,
+        "clock": "std::time::Instant",
+        "layout": "structure-of-arrays",
+        "machine": "arm64",
+        "output_validation": "all_lanes",
+        "packing": "excluded",
+        "simd": "compiler-target",
+        "system": "Darwin",
+        "threads": 1
+      },
+      "implementation": {
+        "backend": "cpu-release",
+        "compiler": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+        "dirty": true,
+        "family": "rust",
+        "flags": [
+          "target: aarch64-apple-darwin",
+          "features: default",
+          "profile: release",
+          "codegen-units: 1",
+          "lto: fat",
+          "RUSTFLAGS: none"
+        ],
+        "name": "gafro-rust",
+        "repository_revision": "7b72e5f5595d89a7e453dbbe71b15217aa42ab7a"
+      },
+      "operations_per_sample": 16384,
+      "oracle": {
+        "value": 3.5
+      },
+      "reason": "",
+      "sample_durations_ns": [
+        18459,
+        19000,
+        19083,
+        19083,
+        19208,
+        19000,
+        19083,
+        19084,
+        19166,
+        19125,
+        19083,
+        19209,
+        18959,
+        19083,
+        19083
+      ],
+      "schema_version": "gafro-benchmark-result/v1",
+      "status": "supported",
+      "warmup_operations": 4096,
+      "workload_id": "batch_point_transform/f64/n4096/e1_lane0"
+    },
+    {
+      "host": {
+        "clock": "std::time::Instant",
+        "machine": "arm64",
+        "system": "Darwin"
+      },
+      "implementation": {
+        "backend": "cpu-release",
+        "compiler": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+        "dirty": true,
+        "family": "rust",
+        "flags": [
+          "target: aarch64-apple-darwin",
+          "features: default",
+          "profile: release",
+          "codegen-units: 1",
+          "lto: fat",
+          "RUSTFLAGS: none"
+        ],
+        "name": "gafro-rust",
+        "repository_revision": "7b72e5f5595d89a7e453dbbe71b15217aa42ab7a"
+      },
+      "operations_per_sample": 10000,
+      "oracle": {
+        "value": 1
+      },
+      "reason": "",
+      "sample_durations_ns": [
+        50199000,
+        48548708,
+        48459292,
+        48266416,
+        48156250,
+        53036875,
+        53085875,
+        52494833,
+        51441667,
+        52057375,
+        51237959,
+        50966792,
+        50489666,
+        54032083,
+        55506250
+      ],
+      "schema_version": "gafro-benchmark-result/v1",
+      "status": "supported",
+      "warmup_operations": 1000,
+      "workload_id": "dense_geometric_product/f64/orthogonal"
+    },
+    {
+      "host": {
+        "clock": "std::time::Instant",
+        "machine": "arm64",
+        "system": "Darwin"
+      },
+      "implementation": {
+        "backend": "cpu-release",
+        "compiler": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+        "dirty": true,
+        "family": "rust",
+        "flags": [
+          "target: aarch64-apple-darwin",
+          "features: default",
+          "profile: release",
+          "codegen-units: 1",
+          "lto: fat",
+          "RUSTFLAGS: none"
+        ],
+        "name": "gafro-rust",
+        "repository_revision": "7b72e5f5595d89a7e453dbbe71b15217aa42ab7a"
+      },
+      "operations_per_sample": 10000,
+      "oracle": {
+        "value": 1
+      },
+      "reason": "",
+      "sample_durations_ns": [
+        68565125,
+        68072000,
+        70566417,
+        68766000,
+        68454500,
+        69843333,
+        74246875,
+        75349625,
+        75013583,
+        73862000,
+        73520959,
+        76331834,
+        73845458,
+        74461292,
+        72858042
+      ],
+      "schema_version": "gafro-benchmark-result/v1",
+      "status": "supported",
+      "warmup_operations": 1000,
+      "workload_id": "dense_geometric_product/f64/orthogonal_conversion"
+    },
+    {
+      "host": {},
+      "implementation": {
+        "backend": "cpu-release",
+        "compiler": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+        "dirty": true,
+        "family": "rust",
+        "flags": [
+          "target: aarch64-apple-darwin",
+          "features: default",
+          "profile: release",
+          "codegen-units: 1",
+          "lto: fat",
+          "RUSTFLAGS: none"
+        ],
+        "name": "gafro-rust",
+        "repository_revision": "7b72e5f5595d89a7e453dbbe71b15217aa42ab7a"
+      },
+      "reason": "legacy contract ID does not declare the orthogonal basis; use the explicit orthogonal variants",
+      "schema_version": "gafro-benchmark-result/v1",
+      "status": "unsupported",
+      "workload_id": "dense_geometric_product/f64/scalar"
+    },
+    {
+      "host": {
+        "clock": "std::time::Instant",
+        "machine": "arm64",
+        "system": "Darwin"
+      },
+      "implementation": {
+        "backend": "cpu-release",
+        "compiler": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+        "dirty": true,
+        "family": "rust",
+        "flags": [
+          "target: aarch64-apple-darwin",
+          "features: default",
+          "profile: release",
+          "codegen-units: 1",
+          "lto: fat",
+          "RUSTFLAGS: none"
+        ],
+        "name": "gafro-rust",
+        "repository_revision": "7b72e5f5595d89a7e453dbbe71b15217aa42ab7a"
+      },
+      "operations_per_sample": 10000,
+      "oracle": {
+        "value": 1
+      },
+      "reason": "",
+      "sample_durations_ns": [
+        8541,
+        8417,
+        8459,
+        8334,
+        8334,
+        9917,
+        8458,
+        8333,
+        8333,
+        8375,
+        8334,
+        8334,
+        8334,
+        8334,
+        8334
+      ],
+      "schema_version": "gafro-benchmark-result/v1",
+      "status": "supported",
+      "warmup_operations": 1000,
+      "workload_id": "motor_composition_gp/f64/scalar"
+    },
+    {
+      "host": {
+        "clock": "std::time::Instant",
+        "machine": "arm64",
+        "system": "Darwin"
+      },
+      "implementation": {
+        "backend": "cpu-release",
+        "compiler": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+        "dirty": true,
+        "family": "rust",
+        "flags": [
+          "target: aarch64-apple-darwin",
+          "features: default",
+          "profile: release",
+          "codegen-units: 1",
+          "lto: fat",
+          "RUSTFLAGS: none"
+        ],
+        "name": "gafro-rust",
+        "repository_revision": "7b72e5f5595d89a7e453dbbe71b15217aa42ab7a"
+      },
+      "operations_per_sample": 10000,
+      "oracle": {
+        "value": 1
+      },
+      "reason": "",
+      "sample_durations_ns": [
+        299416,
+        297750,
+        297541,
+        297417,
+        297250,
+        296916,
+        297292,
+        296708,
+        296333,
+        297375,
+        297000,
+        297250,
+        298667,
+        300916,
+        297500
+      ],
+      "schema_version": "gafro-benchmark-result/v1",
+      "status": "supported",
+      "warmup_operations": 1000,
+      "workload_id": "point_pair_outer_product/f64/e12"
+    },
+    {
+      "host": {
+        "clock": "std::time::Instant",
+        "machine": "arm64",
+        "system": "Darwin"
+      },
+      "implementation": {
+        "backend": "cpu-release",
+        "compiler": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+        "dirty": true,
+        "family": "rust",
+        "flags": [
+          "target: aarch64-apple-darwin",
+          "features: default",
+          "profile: release",
+          "codegen-units: 1",
+          "lto: fat",
+          "RUSTFLAGS: none"
+        ],
+        "name": "gafro-rust",
+        "repository_revision": "7b72e5f5595d89a7e453dbbe71b15217aa42ab7a"
+      },
+      "operations_per_sample": 10000,
+      "oracle": {
+        "value": -1.4142135623730951
+      },
+      "reason": "",
+      "sample_durations_ns": [
+        405500,
+        417500,
+        418708,
+        402458,
+        402792,
+        402875,
+        403709,
+        405958,
+        403333,
+        403459,
+        402458,
+        402791,
+        402875,
+        403333,
+        403583
+      ],
+      "schema_version": "gafro-benchmark-result/v1",
+      "status": "supported",
+      "warmup_operations": 1000,
+      "workload_id": "robotics_forward_kinematics_2r/f64/motor_checksum"
+    },
+    {
+      "host": {
+        "clock": "std::time::Instant",
+        "machine": "arm64",
+        "system": "Darwin"
+      },
+      "implementation": {
+        "backend": "cpu-release",
+        "compiler": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+        "dirty": true,
+        "family": "rust",
+        "flags": [
+          "target: aarch64-apple-darwin",
+          "features: default",
+          "profile: release",
+          "codegen-units: 1",
+          "lto: fat",
+          "RUSTFLAGS: none"
+        ],
+        "name": "gafro-rust",
+        "repository_revision": "7b72e5f5595d89a7e453dbbe71b15217aa42ab7a"
+      },
+      "operations_per_sample": 10000,
+      "oracle": {
+        "value": 5
+      },
+      "reason": "",
+      "sample_durations_ns": [
+        1413667,
+        1553042,
+        1550709,
+        1488291,
+        1468667,
+        1458084,
+        1426542,
+        1382916,
+        1326375,
+        1329208,
+        1336792,
+        1327584,
+        1335375,
+        1347542,
+        1349917
+      ],
+      "schema_version": "gafro-benchmark-result/v1",
+      "status": "supported",
+      "warmup_operations": 1000,
+      "workload_id": "robotics_geometric_jacobian_2r/f64/base_checksum"
+    },
+    {
+      "host": {
+        "clock": "std::time::Instant",
+        "machine": "arm64",
+        "system": "Darwin"
+      },
+      "implementation": {
+        "backend": "cpu-release",
+        "compiler": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+        "dirty": true,
+        "family": "rust",
+        "flags": [
+          "target: aarch64-apple-darwin",
+          "features: default",
+          "profile: release",
+          "codegen-units: 1",
+          "lto: fat",
+          "RUSTFLAGS: none"
+        ],
+        "name": "gafro-rust",
+        "repository_revision": "7b72e5f5595d89a7e453dbbe71b15217aa42ab7a"
+      },
+      "operations_per_sample": 10000,
+      "oracle": {
+        "value": 0.7071067811865476
+      },
+      "reason": "",
+      "sample_durations_ns": [
+        5709,
+        5666,
+        5667,
+        5625,
+        5583,
+        5583,
+        5583,
+        5583,
+        5584,
+        5584,
+        5584,
+        5625,
+        5583,
+        5583,
+        5583
+      ],
+      "schema_version": "gafro-benchmark-result/v1",
+      "status": "supported",
+      "warmup_operations": 1000,
+      "workload_id": "rotor_construction/f64/scalar"
+    },
+    {
+      "host": {
+        "clock": "std::time::Instant",
+        "machine": "arm64",
+        "system": "Darwin"
+      },
+      "implementation": {
+        "backend": "cpu-release",
+        "compiler": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+        "dirty": true,
+        "family": "rust",
+        "flags": [
+          "target: aarch64-apple-darwin",
+          "features: default",
+          "profile: release",
+          "codegen-units: 1",
+          "lto: fat",
+          "RUSTFLAGS: none"
+        ],
+        "name": "gafro-rust",
+        "repository_revision": "7b72e5f5595d89a7e453dbbe71b15217aa42ab7a"
+      },
+      "operations_per_sample": 10000,
+      "oracle": {
+        "value": 3.5
+      },
+      "reason": "",
+      "sample_durations_ns": [
+        20125,
+        20125,
+        20042,
+        20084,
+        20083,
+        20083,
+        20083,
+        20083,
+        20084,
+        20084,
+        20084,
+        20208,
+        20167,
+        20125,
+        20167
+      ],
+      "schema_version": "gafro-benchmark-result/v1",
+      "status": "supported",
+      "warmup_operations": 1000,
+      "workload_id": "sandwich_point_transform/f64/e1"
+    },
+    {
+      "host": {
+        "clock": "std::time::Instant",
+        "machine": "arm64",
+        "system": "Darwin"
+      },
+      "implementation": {
+        "backend": "cpu-release",
+        "compiler": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+        "dirty": true,
+        "family": "rust",
+        "flags": [
+          "target: aarch64-apple-darwin",
+          "features: default",
+          "profile: release",
+          "codegen-units: 1",
+          "lto: fat",
+          "RUSTFLAGS: none"
+        ],
+        "name": "gafro-rust",
+        "repository_revision": "7b72e5f5595d89a7e453dbbe71b15217aa42ab7a"
+      },
+      "operations_per_sample": 10000,
+      "oracle": {
+        "value": 12.324
+      },
+      "reason": "",
+      "sample_durations_ns": [
+        1066667,
+        1096042,
+        1069500,
+        1076500,
+        1078958,
+        1065583,
+        1076708,
+        1063125,
+        1045458,
+        1078250,
+        1038417,
+        1067000,
+        1053959,
+        1074708,
+        1066625
+      ],
+      "schema_version": "gafro-benchmark-result/v1",
+      "status": "supported",
+      "warmup_operations": 1000,
+      "workload_id": "spatial_inertia_action/f64/full_tensor_wrench_checksum"
+    },
+    {
+      "host": {
+        "clock": "std::time::Instant",
+        "machine": "arm64",
+        "system": "Darwin"
+      },
+      "implementation": {
+        "backend": "cpu-release",
+        "compiler": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+        "dirty": true,
+        "family": "rust",
+        "flags": [
+          "target: aarch64-apple-darwin",
+          "features: default",
+          "profile: release",
+          "codegen-units: 1",
+          "lto: fat",
+          "RUSTFLAGS: none"
+        ],
+        "name": "gafro-rust",
+        "repository_revision": "7b72e5f5595d89a7e453dbbe71b15217aa42ab7a"
+      },
+      "operations_per_sample": 10000,
+      "oracle": {
+        "value": 12.33
+      },
+      "reason": "",
+      "sample_durations_ns": [
+        881834,
+        904041,
+        895292,
+        886250,
+        901792,
+        880750,
+        878875,
+        872417,
+        889750,
+        871208,
+        882584,
+        886416,
+        892250,
+        908459,
+        885417
+      ],
+      "schema_version": "gafro-benchmark-result/v1",
+      "status": "supported",
+      "warmup_operations": 1000,
+      "workload_id": "spatial_inertia_action/f64/wrench_checksum"
+    },
+    {
+      "host": {
+        "clock": "std::time::Instant",
+        "machine": "arm64",
+        "system": "Darwin"
+      },
+      "implementation": {
+        "backend": "cpu-release",
+        "compiler": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+        "dirty": true,
+        "family": "rust",
+        "flags": [
+          "target: aarch64-apple-darwin",
+          "features: default",
+          "profile: release",
+          "codegen-units: 1",
+          "lto: fat",
+          "RUSTFLAGS: none"
+        ],
+        "name": "gafro-rust",
+        "repository_revision": "7b72e5f5595d89a7e453dbbe71b15217aa42ab7a"
+      },
+      "operations_per_sample": 10000,
+      "oracle": {
+        "value": 2
+      },
+      "reason": "",
+      "sample_durations_ns": [
+        4540917,
+        4582542,
+        4517708,
+        4474042,
+        4541625,
+        4452875,
+        4397500,
+        4381834,
+        4445083,
+        4424708,
+        4443375,
+        4515291,
+        4493750,
+        4492333,
+        4443875
+      ],
+      "schema_version": "gafro-benchmark-result/v1",
+      "status": "supported",
+      "warmup_operations": 1000,
+      "workload_id": "spatial_inertia_transform/f64/e01_mass"
+    },
+    {
+      "host": {
+        "clock": "std::time::Instant",
+        "machine": "arm64",
+        "system": "Darwin"
+      },
+      "implementation": {
+        "backend": "cpu-release",
+        "compiler": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+        "dirty": true,
+        "family": "rust",
+        "flags": [
+          "target: aarch64-apple-darwin",
+          "features: default",
+          "profile: release",
+          "codegen-units: 1",
+          "lto: fat",
+          "RUSTFLAGS: none"
+        ],
+        "name": "gafro-rust",
+        "repository_revision": "7b72e5f5595d89a7e453dbbe71b15217aa42ab7a"
+      },
+      "operations_per_sample": 10000,
+      "oracle": {
+        "value": -0.5
+      },
+      "reason": "",
+      "sample_durations_ns": [
+        5625,
+        5666,
+        5667,
+        5667,
+        5625,
+        5625,
+        5625,
+        5583,
+        5583,
+        5583,
+        5667,
+        5625,
+        5584,
+        5584,
+        5584
+      ],
+      "schema_version": "gafro-benchmark-result/v1",
+      "status": "supported",
+      "warmup_operations": 1000,
+      "workload_id": "translator_construction/f64/e1i"
+    }
+  ],
+  "schema_version": "gafro-benchmark-bundle/v1"
+}

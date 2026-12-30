@@ -1,0 +1,21 @@
+contract_main: profile full, Darwin arm64
+contract_main: load 3.24853515625 calibration 6000 ns
+contract_main: dense_geometric_product/f64/scalar supported 15 samples
+contract_main: dense_geometric_product/f64/orthogonal supported 15 samples
+contract_main: dense_geometric_product/f64/orthogonal_conversion supported 15 samples
+contract_main: motor_composition_gp/f64/scalar supported 15 samples
+contract_main: sandwich_point_transform/f64/e1 supported 15 samples
+contract_main: point_pair_outer_product/f64/e12 supported 15 samples
+contract_main: rotor_construction/f64/scalar supported 15 samples
+contract_main: translator_construction/f64/e1i supported 15 samples
+contract_main: batch_motor_composition/f64/n16/scalar_lane0 supported 15 samples
+contract_main: batch_motor_composition/f64/n256/scalar_lane0 supported 15 samples
+contract_main: batch_motor_composition/f64/n4096/scalar_lane0 supported 15 samples
+contract_main: batch_point_transform/f64/n16/e1_lane0 supported 15 samples
+contract_main: batch_point_transform/f64/n256/e1_lane0 supported 15 samples
+contract_main: batch_point_transform/f64/n4096/e1_lane0 supported 15 samples
+contract_main: robotics_forward_kinematics_2r/f64/motor_checksum supported 15 samples
+contract_main: robotics_geometric_jacobian_2r/f64/base_checksum supported 15 samples
+contract_main: spatial_inertia_action/f64/wrench_checksum supported 15 samples
+contract_main: spatial_inertia_transform/f64/e01_mass supported 15 samples
+contract_main: spatial_inertia_action/f64/full_tensor_wrench_checksum supported 15 samples

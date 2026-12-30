@@ -1,0 +1,23 @@
+{
+  "blood": "blood",
+  "cargo": "cargo",
+  "cpp_build_path": null,
+  "cpp_compiler": null,
+  "idris2_backend": "chez",
+  "idris2_compiler": "idris2",
+  "implementations": [
+    "blood",
+    "rust"
+  ],
+  "julia": "julia",
+  "paths": {
+    "blood": "/Users/durant/Repos/AGENTS/gafro-bench-paths/gafro-blood",
+    "cpp": null,
+    "idris2": null,
+    "julia": null,
+    "rust": "/Users/durant/Repos/AGENTS/gafro-bench-paths/gafro-rust"
+  },
+  "profile": "full",
+  "run_id": "20261230T062452.654752Z",
+  "rustc": "rustc"
+}

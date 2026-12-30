@@ -1,0 +1,3138 @@
+{
+  "comparison_policy": "Canonical GA computations are primary. Optimization variants are reported separately and never replace a canonical operation.",
+  "input_run_ids": [
+    "20261230T062452.654752Z"
+  ],
+  "schema_version": "gafro-benchmark-summary/v1",
+  "statistics": {
+    "center": "median",
+    "dispersion": "unscaled median absolute deviation (MAD)"
+  },
+  "workloads": [
+    {
+      "apparent_winner": {
+        "implementation": "blood",
+        "likely_reason": "representation, compiler, and backend code generation are likely contributors",
+        "scope": "this compatible run only"
+      },
+      "category": "canonical",
+      "cells": [
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "cpp",
+          "label": "cpp",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "idris2",
+          "label": "idris2",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "capability_class": "equivalent_supported",
+          "cpu": null,
+          "dirty": true,
+          "dispersion": "unscaled median absolute deviation (MAD)",
+          "environment": {
+            "backend": "cpu-release",
+            "compiler": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+            "flags": [
+              "target: aarch64-apple-darwin",
+              "features: default",
+              "profile: release",
+              "codegen-units: 1",
+              "lto: fat",
+              "RUSTFLAGS: none"
+            ],
+            "host": {
+              "clock": "std::time::Instant",
+              "machine": "arm64",
+              "python": "3.15.2",
+              "release": "27.2.0",
+              "system": "Darwin"
+            }
+          },
+          "execution": null,
+          "gpu": null,
+          "implementation": "rust",
+          "label": "rust",
+          "mad_ns_per_operation": 179.89159999999993,
+          "median_ns_per_operation": 5123.7959,
+          "repository_revision": "7b72e5f5595d89a7e453dbbe71b15217aa42ab7a",
+          "sample_count": 15,
+          "samples_ns_per_operation": [
+            5019.9,
+            4854.8708,
+            4845.9292,
+            4826.6416,
+            4815.625,
+            5303.6875,
+            5308.5875,
+            5249.4833,
+            5144.1667,
+            5205.7375,
+            5123.7959,
+            5096.6792,
+            5048.9666,
+            5403.2083,
+            5550.625
+          ],
+          "status": "supported"
+        },
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "julia",
+          "label": "julia",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "capability_class": "equivalent_supported",
+          "cpu": null,
+          "dirty": false,
+          "dispersion": "unscaled median absolute deviation (MAD)",
+          "environment": {
+            "backend": "cpu-release",
+            "compiler": "blood 0.0.26 (#26b18274, store vintage #33f2e756)",
+            "flags": [
+              "profile: release",
+              "opt: 3",
+              "lto: thin",
+              "overflow: trap",
+              "cpu: default"
+            ],
+            "host": {
+              "clock": "std.perf.now_ns",
+              "load_average_1min": 3.24853515625,
+              "machine": "arm64",
+              "python": "3.15.2",
+              "release": "27.2.0",
+              "scalar_chain_ns": 6000,
+              "system": "Darwin"
+            }
+          },
+          "execution": null,
+          "gpu": null,
+          "implementation": "blood",
+          "label": "blood",
+          "mad_ns_per_operation": 1.0125000000000455,
+          "median_ns_per_operation": 533.5125,
+          "repository_revision": "2656d8972c9efb2f7203cea51f52f76ba4d2812f",
+          "sample_count": 15,
+          "samples_ns_per_operation": [
+            533.5125,
+            531.825,
+            535.5125,
+            531.4125,
+            531.2417,
+            534.0541,
+            535.7125,
+            531.0,
+            534.6333,
+            533.9417,
+            533.6167,
+            532.5041,
+            532.5,
+            533.0542,
+            533.5125
+          ],
+          "status": "supported"
+        }
+      ],
+      "comparison_note": "compatible within recorded metadata",
+      "definition_id": "d12b646ea7a09ba007a1db77eb48ba62fcaaf3beaf399efce27616975f1f4c28",
+      "environments_compatible": true,
+      "execution_contracts_compatible": true,
+      "ratio_compatible": true,
+      "ratios": [
+        {
+          "denominator": "blood",
+          "median_ratio": 9.603891005365384,
+          "numerator": "rust"
+        }
+      ],
+      "workload_id": "dense_geometric_product/f64/orthogonal"
+    },
+    {
+      "apparent_winner": {
+        "implementation": "blood",
+        "likely_reason": "representation, compiler, and backend code generation are likely contributors",
+        "scope": "this compatible run only"
+      },
+      "category": "canonical",
+      "cells": [
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "cpp",
+          "label": "cpp",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "idris2",
+          "label": "idris2",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "capability_class": "equivalent_supported",
+          "cpu": null,
+          "dirty": true,
+          "dispersion": "unscaled median absolute deviation (MAD)",
+          "environment": {
+            "backend": "cpu-release",
+            "compiler": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+            "flags": [
+              "target: aarch64-apple-darwin",
+              "features: default",
+              "profile: release",
+              "codegen-units: 1",
+              "lto: fat",
+              "RUSTFLAGS: none"
+            ],
+            "host": {
+              "clock": "std::time::Instant",
+              "machine": "arm64",
+              "python": "3.15.2",
+              "release": "27.2.0",
+              "system": "Darwin"
+            }
+          },
+          "execution": null,
+          "gpu": null,
+          "implementation": "rust",
+          "label": "rust",
+          "mad_ns_per_operation": 182.86659999999938,
+          "median_ns_per_operation": 7352.0959,
+          "repository_revision": "7b72e5f5595d89a7e453dbbe71b15217aa42ab7a",
+          "sample_count": 15,
+          "samples_ns_per_operation": [
+            6856.5125,
+            6807.2,
+            7056.6417,
+            6876.6,
+            6845.45,
+            6984.3333,
+            7424.6875,
+            7534.9625,
+            7501.3583,
+            7386.2,
+            7352.0959,
+            7633.1834,
+            7384.5458,
+            7446.1292,
+            7285.8042
+          ],
+          "status": "supported"
+        },
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "julia",
+          "label": "julia",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "capability_class": "equivalent_supported",
+          "cpu": null,
+          "dirty": false,
+          "dispersion": "unscaled median absolute deviation (MAD)",
+          "environment": {
+            "backend": "cpu-release",
+            "compiler": "blood 0.0.26 (#26b18274, store vintage #33f2e756)",
+            "flags": [
+              "profile: release",
+              "opt: 3",
+              "lto: thin",
+              "overflow: trap",
+              "cpu: default"
+            ],
+            "host": {
+              "clock": "std.perf.now_ns",
+              "load_average_1min": 3.24853515625,
+              "machine": "arm64",
+              "python": "3.15.2",
+              "release": "27.2.0",
+              "scalar_chain_ns": 6000,
+              "system": "Darwin"
+            }
+          },
+          "execution": null,
+          "gpu": null,
+          "implementation": "blood",
+          "label": "blood",
+          "mad_ns_per_operation": 15.745900000000006,
+          "median_ns_per_operation": 584.6125,
+          "repository_revision": "2656d8972c9efb2f7203cea51f52f76ba4d2812f",
+          "sample_count": 15,
+          "samples_ns_per_operation": [
+            619.5833,
+            608.5625,
+            608.65,
+            609.0667,
+            607.3125,
+            603.5542,
+            587.5542,
+            571.8583,
+            559.7584,
+            568.8666,
+            578.1917,
+            578.3333,
+            579.9458,
+            584.6125,
+            583.5959
+          ],
+          "status": "supported"
+        }
+      ],
+      "comparison_note": "compatible within recorded metadata",
+      "definition_id": "3ca75c2bc5b00f700444b6dedbefa021ccc976c0522e7a47d4fb3b5bd2ba180f",
+      "environments_compatible": true,
+      "execution_contracts_compatible": true,
+      "ratio_compatible": true,
+      "ratios": [
+        {
+          "denominator": "blood",
+          "median_ratio": 12.57601556586628,
+          "numerator": "rust"
+        }
+      ],
+      "workload_id": "dense_geometric_product/f64/orthogonal_conversion"
+    },
+    {
+      "apparent_winner": null,
+      "category": "canonical",
+      "cells": [
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "cpp",
+          "label": "cpp",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "idris2",
+          "label": "idris2",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "gap": {
+            "algorithm_portability": "A proven algorithm from another implementation can guide a native implementation, but cannot be benchmarked as if already present.",
+            "classification": "genuinely_missing",
+            "required_work": "add a production API plus a language-native adapter and canonical oracle tests",
+            "tradeoffs": "API complexity and maintenance; representation choices affect allocation and SIMD/GPU portability"
+          },
+          "implementation": "rust",
+          "label": "rust",
+          "reason": "legacy contract ID does not declare the orthogonal basis; use the explicit orthogonal variants",
+          "status": "unsupported"
+        },
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "julia",
+          "label": "julia",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "capability_class": "equivalent_supported",
+          "cpu": null,
+          "dirty": false,
+          "dispersion": "unscaled median absolute deviation (MAD)",
+          "environment": {
+            "backend": "cpu-release",
+            "compiler": "blood 0.0.26 (#26b18274, store vintage #33f2e756)",
+            "flags": [
+              "profile: release",
+              "opt: 3",
+              "lto: thin",
+              "overflow: trap",
+              "cpu: default"
+            ],
+            "host": {
+              "clock": "std.perf.now_ns",
+              "load_average_1min": 3.24853515625,
+              "machine": "arm64",
+              "python": "3.15.2",
+              "release": "27.2.0",
+              "scalar_chain_ns": 6000,
+              "system": "Darwin"
+            }
+          },
+          "execution": null,
+          "gpu": null,
+          "implementation": "blood",
+          "label": "blood",
+          "mad_ns_per_operation": 1.6417000000000144,
+          "median_ns_per_operation": 626.4167,
+          "repository_revision": "2656d8972c9efb2f7203cea51f52f76ba4d2812f",
+          "sample_count": 15,
+          "samples_ns_per_operation": [
+            698.1416,
+            653.1459,
+            620.3,
+            613.1958,
+            616.7125,
+            624.9292,
+            626.375,
+            624.775,
+            628.425,
+            624.6834,
+            626.4167,
+            626.9333,
+            626.6334,
+            626.775,
+            626.7875
+          ],
+          "status": "supported"
+        }
+      ],
+      "comparison_note": "rankings omitted: fewer than two supported implementations",
+      "definition_id": "f34591e86a9f26e8dd94a66f527a579fe7683be9218f093bb3b9b74a3880b1b2",
+      "environments_compatible": false,
+      "execution_contracts_compatible": false,
+      "ratio_compatible": false,
+      "ratios": [],
+      "workload_id": "dense_geometric_product/f64/scalar"
+    },
+    {
+      "apparent_winner": {
+        "implementation": "blood",
+        "likely_reason": "representation, compiler, and backend code generation are likely contributors",
+        "scope": "this compatible run only"
+      },
+      "category": "canonical",
+      "cells": [
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "cpp",
+          "label": "cpp",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "idris2",
+          "label": "idris2",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "capability_class": "equivalent_supported",
+          "cpu": null,
+          "dirty": true,
+          "dispersion": "unscaled median absolute deviation (MAD)",
+          "environment": {
+            "backend": "cpu-release",
+            "compiler": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+            "flags": [
+              "target: aarch64-apple-darwin",
+              "features: default",
+              "profile: release",
+              "codegen-units: 1",
+              "lto: fat",
+              "RUSTFLAGS: none"
+            ],
+            "host": {
+              "clock": "std::time::Instant",
+              "machine": "arm64",
+              "python": "3.15.2",
+              "release": "27.2.0",
+              "system": "Darwin"
+            }
+          },
+          "execution": null,
+          "gpu": null,
+          "implementation": "rust",
+          "label": "rust",
+          "mad_ns_per_operation": 9.999999999998899e-05,
+          "median_ns_per_operation": 0.8334,
+          "repository_revision": "7b72e5f5595d89a7e453dbbe71b15217aa42ab7a",
+          "sample_count": 15,
+          "samples_ns_per_operation": [
+            0.8541,
+            0.8417,
+            0.8459,
+            0.8334,
+            0.8334,
+            0.9917,
+            0.8458,
+            0.8333,
+            0.8333,
+            0.8375,
+            0.8334,
+            0.8334,
+            0.8334,
+            0.8334,
+            0.8334
+          ],
+          "status": "supported"
+        },
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "julia",
+          "label": "julia",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "capability_class": "equivalent_supported",
+          "cpu": null,
+          "dirty": false,
+          "dispersion": "unscaled median absolute deviation (MAD)",
+          "environment": {
+            "backend": "cpu-release",
+            "compiler": "blood 0.0.26 (#26b18274, store vintage #33f2e756)",
+            "flags": [
+              "profile: release",
+              "opt: 3",
+              "lto: thin",
+              "overflow: trap",
+              "cpu: default"
+            ],
+            "host": {
+              "clock": "std.perf.now_ns",
+              "load_average_1min": 3.24853515625,
+              "machine": "arm64",
+              "python": "3.15.2",
+              "release": "27.2.0",
+              "scalar_chain_ns": 6000,
+              "system": "Darwin"
+            }
+          },
+          "execution": null,
+          "gpu": null,
+          "implementation": "blood",
+          "label": "blood",
+          "mad_ns_per_operation": 0.0,
+          "median_ns_per_operation": 0.8208,
+          "repository_revision": "2656d8972c9efb2f7203cea51f52f76ba4d2812f",
+          "sample_count": 15,
+          "samples_ns_per_operation": [
+            0.8208,
+            0.8208,
+            0.8208,
+            0.8167,
+            0.8208,
+            0.8208,
+            0.8209,
+            0.8167,
+            0.825,
+            0.8208,
+            0.8167,
+            0.8208,
+            0.8167,
+            0.8208,
+            0.8208
+          ],
+          "status": "supported"
+        }
+      ],
+      "comparison_note": "compatible within recorded metadata",
+      "definition_id": "8ed382a086d4ac63eb32c38cfb0585ee38beedba9ea95c996e54bff92c838ab2",
+      "environments_compatible": true,
+      "execution_contracts_compatible": true,
+      "ratio_compatible": true,
+      "ratios": [
+        {
+          "denominator": "blood",
+          "median_ratio": 1.0153508771929824,
+          "numerator": "rust"
+        }
+      ],
+      "workload_id": "motor_composition_gp/f64/scalar"
+    },
+    {
+      "apparent_winner": {
+        "implementation": "rust",
+        "likely_reason": "representation, compiler, and backend code generation are likely contributors",
+        "scope": "this compatible run only"
+      },
+      "category": "canonical",
+      "cells": [
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "cpp",
+          "label": "cpp",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "idris2",
+          "label": "idris2",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "capability_class": "equivalent_supported",
+          "cpu": null,
+          "dirty": true,
+          "dispersion": "unscaled median absolute deviation (MAD)",
+          "environment": {
+            "backend": "cpu-release",
+            "compiler": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+            "flags": [
+              "target: aarch64-apple-darwin",
+              "features: default",
+              "profile: release",
+              "codegen-units: 1",
+              "lto: fat",
+              "RUSTFLAGS: none"
+            ],
+            "host": {
+              "clock": "std::time::Instant",
+              "machine": "arm64",
+              "python": "3.15.2",
+              "release": "27.2.0",
+              "system": "Darwin"
+            }
+          },
+          "execution": null,
+          "gpu": null,
+          "implementation": "rust",
+          "label": "rust",
+          "mad_ns_per_operation": 0.03749999999999787,
+          "median_ns_per_operation": 29.7375,
+          "repository_revision": "7b72e5f5595d89a7e453dbbe71b15217aa42ab7a",
+          "sample_count": 15,
+          "samples_ns_per_operation": [
+            29.9416,
+            29.775,
+            29.7541,
+            29.7417,
+            29.725,
+            29.6916,
+            29.7292,
+            29.6708,
+            29.6333,
+            29.7375,
+            29.7,
+            29.725,
+            29.8667,
+            30.0916,
+            29.75
+          ],
+          "status": "supported"
+        },
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "julia",
+          "label": "julia",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "capability_class": "equivalent_supported",
+          "cpu": null,
+          "dirty": false,
+          "dispersion": "unscaled median absolute deviation (MAD)",
+          "environment": {
+            "backend": "cpu-release",
+            "compiler": "blood 0.0.26 (#26b18274, store vintage #33f2e756)",
+            "flags": [
+              "profile: release",
+              "opt: 3",
+              "lto: thin",
+              "overflow: trap",
+              "cpu: default"
+            ],
+            "host": {
+              "clock": "std.perf.now_ns",
+              "load_average_1min": 3.24853515625,
+              "machine": "arm64",
+              "python": "3.15.2",
+              "release": "27.2.0",
+              "scalar_chain_ns": 6000,
+              "system": "Darwin"
+            }
+          },
+          "execution": null,
+          "gpu": null,
+          "implementation": "blood",
+          "label": "blood",
+          "mad_ns_per_operation": 0.23339999999999606,
+          "median_ns_per_operation": 38.7709,
+          "repository_revision": "2656d8972c9efb2f7203cea51f52f76ba4d2812f",
+          "sample_count": 15,
+          "samples_ns_per_operation": [
+            38.7709,
+            38.7583,
+            40.7875,
+            38.7542,
+            40.2916,
+            38.7959,
+            38.5292,
+            40.3042,
+            38.5375,
+            38.5416,
+            38.8542,
+            39.9833,
+            38.5292,
+            38.5375,
+            39.4375
+          ],
+          "status": "supported"
+        }
+      ],
+      "comparison_note": "compatible within recorded metadata",
+      "definition_id": "9cce23f918372750e44144cea2d4db19c186c4f00121057ff0317ba744972517",
+      "environments_compatible": true,
+      "execution_contracts_compatible": true,
+      "ratio_compatible": true,
+      "ratios": [
+        {
+          "denominator": "blood",
+          "median_ratio": 0.7670056666210999,
+          "numerator": "rust"
+        }
+      ],
+      "workload_id": "point_pair_outer_product/f64/e12"
+    },
+    {
+      "apparent_winner": {
+        "implementation": "blood",
+        "likely_reason": "representation, compiler, and backend code generation are likely contributors",
+        "scope": "this compatible run only"
+      },
+      "category": "canonical",
+      "cells": [
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "cpp",
+          "label": "cpp",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "idris2",
+          "label": "idris2",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "capability_class": "equivalent_supported",
+          "cpu": null,
+          "dirty": true,
+          "dispersion": "unscaled median absolute deviation (MAD)",
+          "environment": {
+            "backend": "cpu-release",
+            "compiler": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+            "flags": [
+              "target: aarch64-apple-darwin",
+              "features: default",
+              "profile: release",
+              "codegen-units: 1",
+              "lto: fat",
+              "RUSTFLAGS: none"
+            ],
+            "host": {
+              "clock": "std::time::Instant",
+              "machine": "arm64",
+              "python": "3.15.2",
+              "release": "27.2.0",
+              "system": "Darwin"
+            }
+          },
+          "execution": null,
+          "gpu": null,
+          "implementation": "rust",
+          "label": "rust",
+          "mad_ns_per_operation": 0.05409999999999826,
+          "median_ns_per_operation": 40.3333,
+          "repository_revision": "7b72e5f5595d89a7e453dbbe71b15217aa42ab7a",
+          "sample_count": 15,
+          "samples_ns_per_operation": [
+            40.55,
+            41.75,
+            41.8708,
+            40.2458,
+            40.2792,
+            40.2875,
+            40.3709,
+            40.5958,
+            40.3333,
+            40.3459,
+            40.2458,
+            40.2791,
+            40.2875,
+            40.3333,
+            40.3583
+          ],
+          "status": "supported"
+        },
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "julia",
+          "label": "julia",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "capability_class": "equivalent_supported",
+          "cpu": null,
+          "dirty": false,
+          "dispersion": "unscaled median absolute deviation (MAD)",
+          "environment": {
+            "backend": "cpu-release",
+            "compiler": "blood 0.0.26 (#26b18274, store vintage #33f2e756)",
+            "flags": [
+              "profile: release",
+              "opt: 3",
+              "lto: thin",
+              "overflow: trap",
+              "cpu: default"
+            ],
+            "host": {
+              "clock": "std.perf.now_ns",
+              "load_average_1min": 3.24853515625,
+              "machine": "arm64",
+              "python": "3.15.2",
+              "release": "27.2.0",
+              "scalar_chain_ns": 6000,
+              "system": "Darwin"
+            }
+          },
+          "execution": null,
+          "gpu": null,
+          "implementation": "blood",
+          "label": "blood",
+          "mad_ns_per_operation": 0.062400000000003786,
+          "median_ns_per_operation": 37.6916,
+          "repository_revision": "2656d8972c9efb2f7203cea51f52f76ba4d2812f",
+          "sample_count": 15,
+          "samples_ns_per_operation": [
+            37.6916,
+            37.6334,
+            37.7708,
+            37.6708,
+            37.8958,
+            39.775,
+            38.45,
+            37.6333,
+            37.6375,
+            37.65,
+            37.6458,
+            37.6292,
+            38.0583,
+            38.7792,
+            38.1292
+          ],
+          "status": "supported"
+        }
+      ],
+      "comparison_note": "compatible within recorded metadata",
+      "definition_id": "48445ec1053cc407f1d43684d802d9937d814bd0e7ac40ba11f66522a77a3898",
+      "environments_compatible": true,
+      "execution_contracts_compatible": true,
+      "ratio_compatible": true,
+      "ratios": [
+        {
+          "denominator": "blood",
+          "median_ratio": 1.0700872342909296,
+          "numerator": "rust"
+        }
+      ],
+      "workload_id": "robotics_forward_kinematics_2r/f64/motor_checksum"
+    },
+    {
+      "apparent_winner": {
+        "implementation": "blood",
+        "likely_reason": "representation, compiler, and backend code generation are likely contributors",
+        "scope": "this compatible run only"
+      },
+      "category": "canonical",
+      "cells": [
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "cpp",
+          "label": "cpp",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "idris2",
+          "label": "idris2",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "capability_class": "equivalent_supported",
+          "cpu": null,
+          "dirty": true,
+          "dispersion": "unscaled median absolute deviation (MAD)",
+          "environment": {
+            "backend": "cpu-release",
+            "compiler": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+            "flags": [
+              "target: aarch64-apple-darwin",
+              "features: default",
+              "profile: release",
+              "codegen-units: 1",
+              "lto: fat",
+              "RUSTFLAGS: none"
+            ],
+            "host": {
+              "clock": "std::time::Instant",
+              "machine": "arm64",
+              "python": "3.15.2",
+              "release": "27.2.0",
+              "system": "Darwin"
+            }
+          },
+          "execution": null,
+          "gpu": null,
+          "implementation": "rust",
+          "label": "rust",
+          "mad_ns_per_operation": 5.370799999999974,
+          "median_ns_per_operation": 138.2916,
+          "repository_revision": "7b72e5f5595d89a7e453dbbe71b15217aa42ab7a",
+          "sample_count": 15,
+          "samples_ns_per_operation": [
+            141.3667,
+            155.3042,
+            155.0709,
+            148.8291,
+            146.8667,
+            145.8084,
+            142.6542,
+            138.2916,
+            132.6375,
+            132.9208,
+            133.6792,
+            132.7584,
+            133.5375,
+            134.7542,
+            134.9917
+          ],
+          "status": "supported"
+        },
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "julia",
+          "label": "julia",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "capability_class": "equivalent_supported",
+          "cpu": null,
+          "dirty": false,
+          "dispersion": "unscaled median absolute deviation (MAD)",
+          "environment": {
+            "backend": "cpu-release",
+            "compiler": "blood 0.0.26 (#26b18274, store vintage #33f2e756)",
+            "flags": [
+              "profile: release",
+              "opt: 3",
+              "lto: thin",
+              "overflow: trap",
+              "cpu: default"
+            ],
+            "host": {
+              "clock": "std.perf.now_ns",
+              "load_average_1min": 3.24853515625,
+              "machine": "arm64",
+              "python": "3.15.2",
+              "release": "27.2.0",
+              "scalar_chain_ns": 6000,
+              "system": "Darwin"
+            }
+          },
+          "execution": null,
+          "gpu": null,
+          "implementation": "blood",
+          "label": "blood",
+          "mad_ns_per_operation": 0.6749999999999972,
+          "median_ns_per_operation": 57.3125,
+          "repository_revision": "2656d8972c9efb2f7203cea51f52f76ba4d2812f",
+          "sample_count": 15,
+          "samples_ns_per_operation": [
+            57.625,
+            55.6666,
+            57.4208,
+            59.8834,
+            55.775,
+            56.5791,
+            56.8917,
+            57.3167,
+            57.675,
+            56.6375,
+            57.3125,
+            60.3666,
+            57.6917,
+            56.1792,
+            55.9667
+          ],
+          "status": "supported"
+        }
+      ],
+      "comparison_note": "compatible within recorded metadata",
+      "definition_id": "333418fcc7bff6dbc30cf923c052027e00b2969a72027518324c31cd58a1f4b8",
+      "environments_compatible": true,
+      "execution_contracts_compatible": true,
+      "ratio_compatible": true,
+      "ratios": [
+        {
+          "denominator": "blood",
+          "median_ratio": 2.4129395856052342,
+          "numerator": "rust"
+        }
+      ],
+      "workload_id": "robotics_geometric_jacobian_2r/f64/base_checksum"
+    },
+    {
+      "apparent_winner": {
+        "implementation": "rust",
+        "likely_reason": "representation, compiler, and backend code generation are likely contributors",
+        "scope": "this compatible run only"
+      },
+      "category": "canonical",
+      "cells": [
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "cpp",
+          "label": "cpp",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "idris2",
+          "label": "idris2",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "capability_class": "equivalent_supported",
+          "cpu": null,
+          "dirty": true,
+          "dispersion": "unscaled median absolute deviation (MAD)",
+          "environment": {
+            "backend": "cpu-release",
+            "compiler": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+            "flags": [
+              "target: aarch64-apple-darwin",
+              "features: default",
+              "profile: release",
+              "codegen-units: 1",
+              "lto: fat",
+              "RUSTFLAGS: none"
+            ],
+            "host": {
+              "clock": "std::time::Instant",
+              "machine": "arm64",
+              "python": "3.15.2",
+              "release": "27.2.0",
+              "system": "Darwin"
+            }
+          },
+          "execution": null,
+          "gpu": null,
+          "implementation": "rust",
+          "label": "rust",
+          "mad_ns_per_operation": 9.999999999998899e-05,
+          "median_ns_per_operation": 0.5584,
+          "repository_revision": "7b72e5f5595d89a7e453dbbe71b15217aa42ab7a",
+          "sample_count": 15,
+          "samples_ns_per_operation": [
+            0.5709,
+            0.5666,
+            0.5667,
+            0.5625,
+            0.5583,
+            0.5583,
+            0.5583,
+            0.5583,
+            0.5584,
+            0.5584,
+            0.5584,
+            0.5625,
+            0.5583,
+            0.5583,
+            0.5583
+          ],
+          "status": "supported"
+        },
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "julia",
+          "label": "julia",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "capability_class": "equivalent_supported",
+          "cpu": null,
+          "dirty": false,
+          "dispersion": "unscaled median absolute deviation (MAD)",
+          "environment": {
+            "backend": "cpu-release",
+            "compiler": "blood 0.0.26 (#26b18274, store vintage #33f2e756)",
+            "flags": [
+              "profile: release",
+              "opt: 3",
+              "lto: thin",
+              "overflow: trap",
+              "cpu: default"
+            ],
+            "host": {
+              "clock": "std.perf.now_ns",
+              "load_average_1min": 3.24853515625,
+              "machine": "arm64",
+              "python": "3.15.2",
+              "release": "27.2.0",
+              "scalar_chain_ns": 6000,
+              "system": "Darwin"
+            }
+          },
+          "execution": null,
+          "gpu": null,
+          "implementation": "blood",
+          "label": "blood",
+          "mad_ns_per_operation": 0.04999999999999982,
+          "median_ns_per_operation": 7.8625,
+          "repository_revision": "2656d8972c9efb2f7203cea51f52f76ba4d2812f",
+          "sample_count": 15,
+          "samples_ns_per_operation": [
+            8.65,
+            7.8542,
+            7.8291,
+            7.8125,
+            7.8417,
+            7.8292,
+            7.8291,
+            7.8375,
+            8.6417,
+            8.6708,
+            8.6667,
+            8.6666,
+            8.675,
+            7.9625,
+            7.8625
+          ],
+          "status": "supported"
+        }
+      ],
+      "comparison_note": "compatible within recorded metadata",
+      "definition_id": "795127780af7f006151f093b6f2bd16b21afbb46488cd1fa7e03bb614ba246b6",
+      "environments_compatible": true,
+      "execution_contracts_compatible": true,
+      "ratio_compatible": true,
+      "ratios": [
+        {
+          "denominator": "blood",
+          "median_ratio": 0.07102066772655008,
+          "numerator": "rust"
+        }
+      ],
+      "workload_id": "rotor_construction/f64/scalar"
+    },
+    {
+      "apparent_winner": {
+        "implementation": "rust",
+        "likely_reason": "representation, compiler, and backend code generation are likely contributors",
+        "scope": "this compatible run only"
+      },
+      "category": "canonical",
+      "cells": [
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "cpp",
+          "label": "cpp",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "idris2",
+          "label": "idris2",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "capability_class": "equivalent_supported",
+          "cpu": null,
+          "dirty": true,
+          "dispersion": "unscaled median absolute deviation (MAD)",
+          "environment": {
+            "backend": "cpu-release",
+            "compiler": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+            "flags": [
+              "target: aarch64-apple-darwin",
+              "features: default",
+              "profile: release",
+              "codegen-units: 1",
+              "lto: fat",
+              "RUSTFLAGS: none"
+            ],
+            "host": {
+              "clock": "std::time::Instant",
+              "machine": "arm64",
+              "python": "3.15.2",
+              "release": "27.2.0",
+              "system": "Darwin"
+            }
+          },
+          "execution": null,
+          "gpu": null,
+          "implementation": "rust",
+          "label": "rust",
+          "mad_ns_per_operation": 9.999999999976694e-05,
+          "median_ns_per_operation": 2.0084,
+          "repository_revision": "7b72e5f5595d89a7e453dbbe71b15217aa42ab7a",
+          "sample_count": 15,
+          "samples_ns_per_operation": [
+            2.0125,
+            2.0125,
+            2.0042,
+            2.0084,
+            2.0083,
+            2.0083,
+            2.0083,
+            2.0083,
+            2.0084,
+            2.0084,
+            2.0084,
+            2.0208,
+            2.0167,
+            2.0125,
+            2.0167
+          ],
+          "status": "supported"
+        },
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "julia",
+          "label": "julia",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "capability_class": "equivalent_supported",
+          "cpu": null,
+          "dirty": false,
+          "dispersion": "unscaled median absolute deviation (MAD)",
+          "environment": {
+            "backend": "cpu-release",
+            "compiler": "blood 0.0.26 (#26b18274, store vintage #33f2e756)",
+            "flags": [
+              "profile: release",
+              "opt: 3",
+              "lto: thin",
+              "overflow: trap",
+              "cpu: default"
+            ],
+            "host": {
+              "clock": "std.perf.now_ns",
+              "load_average_1min": 3.24853515625,
+              "machine": "arm64",
+              "python": "3.15.2",
+              "release": "27.2.0",
+              "scalar_chain_ns": 6000,
+              "system": "Darwin"
+            }
+          },
+          "execution": null,
+          "gpu": null,
+          "implementation": "blood",
+          "label": "blood",
+          "mad_ns_per_operation": 0.34580000000000055,
+          "median_ns_per_operation": 16.75,
+          "repository_revision": "2656d8972c9efb2f7203cea51f52f76ba4d2812f",
+          "sample_count": 15,
+          "samples_ns_per_operation": [
+            16.6417,
+            16.5291,
+            18.4959,
+            16.4833,
+            16.675,
+            17.65,
+            16.4042,
+            16.75,
+            17.6542,
+            16.325,
+            16.8167,
+            17.65,
+            16.3208,
+            16.9083,
+            17.6708
+          ],
+          "status": "supported"
+        }
+      ],
+      "comparison_note": "compatible within recorded metadata",
+      "definition_id": "9d5bfc2e2134cc4a0c505dbd143c84ca213d71c5b247bd1414a523c0bb49b3d3",
+      "environments_compatible": true,
+      "execution_contracts_compatible": true,
+      "ratio_compatible": true,
+      "ratios": [
+        {
+          "denominator": "blood",
+          "median_ratio": 0.1199044776119403,
+          "numerator": "rust"
+        }
+      ],
+      "workload_id": "sandwich_point_transform/f64/e1"
+    },
+    {
+      "apparent_winner": {
+        "implementation": "blood",
+        "likely_reason": "representation, compiler, and backend code generation are likely contributors",
+        "scope": "this compatible run only"
+      },
+      "category": "canonical",
+      "cells": [
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "cpp",
+          "label": "cpp",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "idris2",
+          "label": "idris2",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "capability_class": "equivalent_supported",
+          "cpu": null,
+          "dirty": true,
+          "dispersion": "unscaled median absolute deviation (MAD)",
+          "environment": {
+            "backend": "cpu-release",
+            "compiler": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+            "flags": [
+              "target: aarch64-apple-darwin",
+              "features: default",
+              "profile: release",
+              "codegen-units: 1",
+              "lto: fat",
+              "RUSTFLAGS: none"
+            ],
+            "host": {
+              "clock": "std::time::Instant",
+              "machine": "arm64",
+              "python": "3.15.2",
+              "release": "27.2.0",
+              "system": "Darwin"
+            }
+          },
+          "execution": null,
+          "gpu": null,
+          "implementation": "rust",
+          "label": "rust",
+          "mad_ns_per_operation": 0.9500000000000028,
+          "median_ns_per_operation": 106.7,
+          "repository_revision": "7b72e5f5595d89a7e453dbbe71b15217aa42ab7a",
+          "sample_count": 15,
+          "samples_ns_per_operation": [
+            106.6667,
+            109.6042,
+            106.95,
+            107.65,
+            107.8958,
+            106.5583,
+            107.6708,
+            106.3125,
+            104.5458,
+            107.825,
+            103.8417,
+            106.7,
+            105.3959,
+            107.4708,
+            106.6625
+          ],
+          "status": "supported"
+        },
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "julia",
+          "label": "julia",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "capability_class": "equivalent_supported",
+          "cpu": null,
+          "dirty": false,
+          "dispersion": "unscaled median absolute deviation (MAD)",
+          "environment": {
+            "backend": "cpu-release",
+            "compiler": "blood 0.0.26 (#26b18274, store vintage #33f2e756)",
+            "flags": [
+              "profile: release",
+              "opt: 3",
+              "lto: thin",
+              "overflow: trap",
+              "cpu: default"
+            ],
+            "host": {
+              "clock": "std.perf.now_ns",
+              "load_average_1min": 3.24853515625,
+              "machine": "arm64",
+              "python": "3.15.2",
+              "release": "27.2.0",
+              "scalar_chain_ns": 6000,
+              "system": "Darwin"
+            }
+          },
+          "execution": null,
+          "gpu": null,
+          "implementation": "blood",
+          "label": "blood",
+          "mad_ns_per_operation": 0.016600000000000392,
+          "median_ns_per_operation": 6.1333,
+          "repository_revision": "2656d8972c9efb2f7203cea51f52f76ba4d2812f",
+          "sample_count": 15,
+          "samples_ns_per_operation": [
+            6.1458,
+            6.1333,
+            6.125,
+            6.4125,
+            7.4125,
+            6.5708,
+            6.1167,
+            6.4625,
+            6.1791,
+            6.1167,
+            6.1,
+            6.1375,
+            6.1167,
+            6.1125,
+            6.125
+          ],
+          "status": "supported"
+        }
+      ],
+      "comparison_note": "compatible within recorded metadata",
+      "definition_id": "4e6c6d9c65d4ca4fc2752654978d9b208bce74c0638c3a2bf95324f2ddd2b695",
+      "environments_compatible": true,
+      "execution_contracts_compatible": true,
+      "ratio_compatible": true,
+      "ratios": [
+        {
+          "denominator": "blood",
+          "median_ratio": 17.396833678443905,
+          "numerator": "rust"
+        }
+      ],
+      "workload_id": "spatial_inertia_action/f64/full_tensor_wrench_checksum"
+    },
+    {
+      "apparent_winner": {
+        "implementation": "blood",
+        "likely_reason": "representation, compiler, and backend code generation are likely contributors",
+        "scope": "this compatible run only"
+      },
+      "category": "canonical",
+      "cells": [
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "cpp",
+          "label": "cpp",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "idris2",
+          "label": "idris2",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "capability_class": "equivalent_supported",
+          "cpu": null,
+          "dirty": true,
+          "dispersion": "unscaled median absolute deviation (MAD)",
+          "environment": {
+            "backend": "cpu-release",
+            "compiler": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+            "flags": [
+              "target: aarch64-apple-darwin",
+              "features: default",
+              "profile: release",
+              "codegen-units: 1",
+              "lto: fat",
+              "RUSTFLAGS: none"
+            ],
+            "host": {
+              "clock": "std::time::Instant",
+              "machine": "arm64",
+              "python": "3.15.2",
+              "release": "27.2.0",
+              "system": "Darwin"
+            }
+          },
+          "execution": null,
+          "gpu": null,
+          "implementation": "rust",
+          "label": "rust",
+          "mad_ns_per_operation": 0.5999999999999943,
+          "median_ns_per_operation": 88.625,
+          "repository_revision": "7b72e5f5595d89a7e453dbbe71b15217aa42ab7a",
+          "sample_count": 15,
+          "samples_ns_per_operation": [
+            88.1834,
+            90.4041,
+            89.5292,
+            88.625,
+            90.1792,
+            88.075,
+            87.8875,
+            87.2417,
+            88.975,
+            87.1208,
+            88.2584,
+            88.6416,
+            89.225,
+            90.8459,
+            88.5417
+          ],
+          "status": "supported"
+        },
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "julia",
+          "label": "julia",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "capability_class": "equivalent_supported",
+          "cpu": null,
+          "dirty": false,
+          "dispersion": "unscaled median absolute deviation (MAD)",
+          "environment": {
+            "backend": "cpu-release",
+            "compiler": "blood 0.0.26 (#26b18274, store vintage #33f2e756)",
+            "flags": [
+              "profile: release",
+              "opt: 3",
+              "lto: thin",
+              "overflow: trap",
+              "cpu: default"
+            ],
+            "host": {
+              "clock": "std.perf.now_ns",
+              "load_average_1min": 3.24853515625,
+              "machine": "arm64",
+              "python": "3.15.2",
+              "release": "27.2.0",
+              "scalar_chain_ns": 6000,
+              "system": "Darwin"
+            }
+          },
+          "execution": null,
+          "gpu": null,
+          "implementation": "blood",
+          "label": "blood",
+          "mad_ns_per_operation": 0.0041999999999999815,
+          "median_ns_per_operation": 4.9583,
+          "repository_revision": "2656d8972c9efb2f7203cea51f52f76ba4d2812f",
+          "sample_count": 15,
+          "samples_ns_per_operation": [
+            4.9792,
+            4.9583,
+            4.9583,
+            4.95,
+            4.9625,
+            4.9458,
+            4.9542,
+            4.95,
+            4.9625,
+            4.9667,
+            4.95,
+            4.9583,
+            4.9542,
+            4.9625,
+            4.9583
+          ],
+          "status": "supported"
+        }
+      ],
+      "comparison_note": "compatible within recorded metadata",
+      "definition_id": "601a39a2953305dd0579625a4703456f0b6de4e4b8ca83878fcf3cdf35c0c075",
+      "environments_compatible": true,
+      "execution_contracts_compatible": true,
+      "ratio_compatible": true,
+      "ratios": [
+        {
+          "denominator": "blood",
+          "median_ratio": 17.87406974164532,
+          "numerator": "rust"
+        }
+      ],
+      "workload_id": "spatial_inertia_action/f64/wrench_checksum"
+    },
+    {
+      "apparent_winner": {
+        "implementation": "blood",
+        "likely_reason": "representation, compiler, and backend code generation are likely contributors",
+        "scope": "this compatible run only"
+      },
+      "category": "canonical",
+      "cells": [
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "cpp",
+          "label": "cpp",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "idris2",
+          "label": "idris2",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "capability_class": "equivalent_supported",
+          "cpu": null,
+          "dirty": true,
+          "dispersion": "unscaled median absolute deviation (MAD)",
+          "environment": {
+            "backend": "cpu-release",
+            "compiler": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+            "flags": [
+              "target: aarch64-apple-darwin",
+              "features: default",
+              "profile: release",
+              "codegen-units: 1",
+              "lto: fat",
+              "RUSTFLAGS: none"
+            ],
+            "host": {
+              "clock": "std::time::Instant",
+              "machine": "arm64",
+              "python": "3.15.2",
+              "release": "27.2.0",
+              "system": "Darwin"
+            }
+          },
+          "execution": null,
+          "gpu": null,
+          "implementation": "rust",
+          "label": "rust",
+          "mad_ns_per_operation": 4.124900000000025,
+          "median_ns_per_operation": 447.4042,
+          "repository_revision": "7b72e5f5595d89a7e453dbbe71b15217aa42ab7a",
+          "sample_count": 15,
+          "samples_ns_per_operation": [
+            454.0917,
+            458.2542,
+            451.7708,
+            447.4042,
+            454.1625,
+            445.2875,
+            439.75,
+            438.1834,
+            444.5083,
+            442.4708,
+            444.3375,
+            451.5291,
+            449.375,
+            449.2333,
+            444.3875
+          ],
+          "status": "supported"
+        },
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "julia",
+          "label": "julia",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "capability_class": "equivalent_supported",
+          "cpu": null,
+          "dirty": false,
+          "dispersion": "unscaled median absolute deviation (MAD)",
+          "environment": {
+            "backend": "cpu-release",
+            "compiler": "blood 0.0.26 (#26b18274, store vintage #33f2e756)",
+            "flags": [
+              "profile: release",
+              "opt: 3",
+              "lto: thin",
+              "overflow: trap",
+              "cpu: default"
+            ],
+            "host": {
+              "clock": "std.perf.now_ns",
+              "load_average_1min": 3.24853515625,
+              "machine": "arm64",
+              "python": "3.15.2",
+              "release": "27.2.0",
+              "scalar_chain_ns": 6000,
+              "system": "Darwin"
+            }
+          },
+          "execution": null,
+          "gpu": null,
+          "implementation": "blood",
+          "label": "blood",
+          "mad_ns_per_operation": 0.0040999999999999925,
+          "median_ns_per_operation": 0.5459,
+          "repository_revision": "2656d8972c9efb2f7203cea51f52f76ba4d2812f",
+          "sample_count": 15,
+          "samples_ns_per_operation": [
+            0.525,
+            0.5417,
+            0.5458,
+            0.5459,
+            0.55,
+            0.5458,
+            0.55,
+            0.5541,
+            0.5459,
+            0.5541,
+            0.5459,
+            0.5416,
+            0.55,
+            0.5458,
+            0.55
+          ],
+          "status": "supported"
+        }
+      ],
+      "comparison_note": "compatible within recorded metadata",
+      "definition_id": "f58263fce2fcfcb48ce1a2aa3e82ce7d0fb896e6f6ffd8cf08a3537f4339ea02",
+      "environments_compatible": true,
+      "execution_contracts_compatible": true,
+      "ratio_compatible": true,
+      "ratios": [
+        {
+          "denominator": "blood",
+          "median_ratio": 819.5717164315809,
+          "numerator": "rust"
+        }
+      ],
+      "workload_id": "spatial_inertia_transform/f64/e01_mass"
+    },
+    {
+      "apparent_winner": {
+        "implementation": "rust",
+        "likely_reason": "representation, compiler, and backend code generation are likely contributors",
+        "scope": "this compatible run only"
+      },
+      "category": "canonical",
+      "cells": [
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "cpp",
+          "label": "cpp",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "idris2",
+          "label": "idris2",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "capability_class": "equivalent_supported",
+          "cpu": null,
+          "dirty": true,
+          "dispersion": "unscaled median absolute deviation (MAD)",
+          "environment": {
+            "backend": "cpu-release",
+            "compiler": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+            "flags": [
+              "target: aarch64-apple-darwin",
+              "features: default",
+              "profile: release",
+              "codegen-units: 1",
+              "lto: fat",
+              "RUSTFLAGS: none"
+            ],
+            "host": {
+              "clock": "std::time::Instant",
+              "machine": "arm64",
+              "python": "3.15.2",
+              "release": "27.2.0",
+              "system": "Darwin"
+            }
+          },
+          "execution": null,
+          "gpu": null,
+          "implementation": "rust",
+          "label": "rust",
+          "mad_ns_per_operation": 0.0040999999999999925,
+          "median_ns_per_operation": 0.5625,
+          "repository_revision": "7b72e5f5595d89a7e453dbbe71b15217aa42ab7a",
+          "sample_count": 15,
+          "samples_ns_per_operation": [
+            0.5625,
+            0.5666,
+            0.5667,
+            0.5667,
+            0.5625,
+            0.5625,
+            0.5625,
+            0.5583,
+            0.5583,
+            0.5583,
+            0.5667,
+            0.5625,
+            0.5584,
+            0.5584,
+            0.5584
+          ],
+          "status": "supported"
+        },
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "julia",
+          "label": "julia",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "capability_class": "equivalent_supported",
+          "cpu": null,
+          "dirty": false,
+          "dispersion": "unscaled median absolute deviation (MAD)",
+          "environment": {
+            "backend": "cpu-release",
+            "compiler": "blood 0.0.26 (#26b18274, store vintage #33f2e756)",
+            "flags": [
+              "profile: release",
+              "opt: 3",
+              "lto: thin",
+              "overflow: trap",
+              "cpu: default"
+            ],
+            "host": {
+              "clock": "std.perf.now_ns",
+              "load_average_1min": 3.24853515625,
+              "machine": "arm64",
+              "python": "3.15.2",
+              "release": "27.2.0",
+              "scalar_chain_ns": 6000,
+              "system": "Darwin"
+            }
+          },
+          "execution": null,
+          "gpu": null,
+          "implementation": "blood",
+          "label": "blood",
+          "mad_ns_per_operation": 0.00010000000000010001,
+          "median_ns_per_operation": 0.6083,
+          "repository_revision": "2656d8972c9efb2f7203cea51f52f76ba4d2812f",
+          "sample_count": 15,
+          "samples_ns_per_operation": [
+            0.6084,
+            0.6083,
+            0.6083,
+            0.6083,
+            0.6042,
+            0.6083,
+            0.6042,
+            0.6041,
+            0.6042,
+            0.6083,
+            0.6083,
+            0.6042,
+            0.6041,
+            0.6084,
+            0.6083
+          ],
+          "status": "supported"
+        }
+      ],
+      "comparison_note": "compatible within recorded metadata",
+      "definition_id": "9f3d798334a511e5c0af86aabcd344dca86111c4bc165f3a0aff632ea026ac7f",
+      "environments_compatible": true,
+      "execution_contracts_compatible": true,
+      "ratio_compatible": true,
+      "ratios": [
+        {
+          "denominator": "blood",
+          "median_ratio": 0.9247082031892159,
+          "numerator": "rust"
+        }
+      ],
+      "workload_id": "translator_construction/f64/e1i"
+    },
+    {
+      "apparent_winner": {
+        "implementation": "rust",
+        "likely_reason": "batch size, structure-of-arrays layout, and SIMD amortization are likely contributors",
+        "scope": "this compatible run only"
+      },
+      "category": "optimization_variant",
+      "cells": [
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "cpp",
+          "label": "cpp",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "idris2",
+          "label": "idris2",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "capability_class": "equivalent_supported",
+          "cpu": null,
+          "dirty": true,
+          "dispersion": "unscaled median absolute deviation (MAD)",
+          "environment": {
+            "backend": "cpu-release",
+            "compiler": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+            "flags": [
+              "target: aarch64-apple-darwin",
+              "features: default",
+              "profile: release",
+              "codegen-units: 1",
+              "lto: fat",
+              "RUSTFLAGS: none"
+            ],
+            "host": {
+              "alignment": "native",
+              "allocation": "excluded",
+              "batch_size": 16,
+              "clock": "std::time::Instant",
+              "layout": "structure-of-arrays",
+              "machine": "arm64",
+              "output_validation": "all_lanes",
+              "packing": "excluded",
+              "python": "3.15.2",
+              "release": "27.2.0",
+              "simd": "compiler-target",
+              "system": "Darwin",
+              "threads": 1
+            }
+          },
+          "execution": null,
+          "gpu": null,
+          "implementation": "rust",
+          "label": "rust",
+          "mad_ns_per_operation": 0.0889892578125,
+          "median_ns_per_operation": 3.9825439453125,
+          "repository_revision": "7b72e5f5595d89a7e453dbbe71b15217aa42ab7a",
+          "sample_count": 15,
+          "samples_ns_per_operation": [
+            3.67230224609375,
+            3.9825439453125,
+            4.06134033203125,
+            4.0614013671875,
+            4.071533203125,
+            3.73333740234375,
+            3.67486572265625,
+            3.69512939453125,
+            3.70025634765625,
+            4.05633544921875,
+            4.06903076171875,
+            4.06390380859375,
+            4.0614013671875,
+            3.72314453125,
+            3.6773681640625
+          ],
+          "status": "supported"
+        },
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "julia",
+          "label": "julia",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "capability_class": "equivalent_supported",
+          "cpu": null,
+          "dirty": false,
+          "dispersion": "unscaled median absolute deviation (MAD)",
+          "environment": {
+            "backend": "cpu-release",
+            "compiler": "blood 0.0.26 (#26b18274, store vintage #33f2e756)",
+            "flags": [
+              "profile: release",
+              "opt: 3",
+              "lto: thin",
+              "overflow: trap",
+              "cpu: default"
+            ],
+            "host": {
+              "alignment": "native",
+              "allocation": "excluded",
+              "batch_size": 16,
+              "clock": "std.perf.now_ns",
+              "layout": "structure-of-arrays",
+              "load_average_1min": 3.24853515625,
+              "machine": "arm64",
+              "output_validation": "all_lanes",
+              "packing": "excluded",
+              "python": "3.15.2",
+              "release": "27.2.0",
+              "scalar_chain_ns": 6000,
+              "simd": "none",
+              "system": "Darwin",
+              "threads": 1
+            }
+          },
+          "execution": null,
+          "gpu": null,
+          "implementation": "blood",
+          "label": "blood",
+          "mad_ns_per_operation": 0.005126953125,
+          "median_ns_per_operation": 5.1600341796875,
+          "repository_revision": "2656d8972c9efb2f7203cea51f52f76ba4d2812f",
+          "sample_count": 15,
+          "samples_ns_per_operation": [
+            5.70172119140625,
+            5.69915771484375,
+            5.42449951171875,
+            5.157470703125,
+            5.157470703125,
+            5.1549072265625,
+            5.1549072265625,
+            5.46014404296875,
+            5.33294677734375,
+            5.15997314453125,
+            5.157470703125,
+            5.1600341796875,
+            5.157470703125,
+            5.5567626953125,
+            5.24139404296875
+          ],
+          "status": "supported"
+        }
+      ],
+      "comparison_note": "compatible within recorded metadata",
+      "definition_id": "84db362fa477b235b0d0e1d87d38e71eecc37ffbb48a57979aedc687d00a9948",
+      "environments_compatible": true,
+      "execution_contracts_compatible": true,
+      "ratio_compatible": true,
+      "ratios": [
+        {
+          "denominator": "blood",
+          "median_ratio": 0.7718057296964822,
+          "numerator": "rust"
+        }
+      ],
+      "workload_id": "batch_motor_composition/f64/n16/scalar_lane0"
+    },
+    {
+      "apparent_winner": {
+        "implementation": "rust",
+        "likely_reason": "batch size, structure-of-arrays layout, and SIMD amortization are likely contributors",
+        "scope": "this compatible run only"
+      },
+      "category": "optimization_variant",
+      "cells": [
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "cpp",
+          "label": "cpp",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "idris2",
+          "label": "idris2",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "capability_class": "equivalent_supported",
+          "cpu": null,
+          "dirty": true,
+          "dispersion": "unscaled median absolute deviation (MAD)",
+          "environment": {
+            "backend": "cpu-release",
+            "compiler": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+            "flags": [
+              "target: aarch64-apple-darwin",
+              "features: default",
+              "profile: release",
+              "codegen-units: 1",
+              "lto: fat",
+              "RUSTFLAGS: none"
+            ],
+            "host": {
+              "alignment": "native",
+              "allocation": "excluded",
+              "batch_size": 256,
+              "clock": "std::time::Instant",
+              "layout": "structure-of-arrays",
+              "machine": "arm64",
+              "output_validation": "all_lanes",
+              "packing": "excluded",
+              "python": "3.15.2",
+              "release": "27.2.0",
+              "simd": "compiler-target",
+              "system": "Darwin",
+              "threads": 1
+            }
+          },
+          "execution": null,
+          "gpu": null,
+          "implementation": "rust",
+          "label": "rust",
+          "mad_ns_per_operation": 0.0762939453125,
+          "median_ns_per_operation": 3.96728515625,
+          "repository_revision": "7b72e5f5595d89a7e453dbbe71b15217aa42ab7a",
+          "sample_count": 15,
+          "samples_ns_per_operation": [
+            3.85791015625,
+            3.8909912109375,
+            4.1402587890625,
+            4.3004150390625,
+            4.3055419921875,
+            3.962158203125,
+            3.92913818359375,
+            3.92913818359375,
+            3.9215087890625,
+            3.92401123046875,
+            4.2139892578125,
+            4.376708984375,
+            4.3487548828125,
+            3.96978759765625,
+            3.96728515625
+          ],
+          "status": "supported"
+        },
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "julia",
+          "label": "julia",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "capability_class": "equivalent_supported",
+          "cpu": null,
+          "dirty": false,
+          "dispersion": "unscaled median absolute deviation (MAD)",
+          "environment": {
+            "backend": "cpu-release",
+            "compiler": "blood 0.0.26 (#26b18274, store vintage #33f2e756)",
+            "flags": [
+              "profile: release",
+              "opt: 3",
+              "lto: thin",
+              "overflow: trap",
+              "cpu: default"
+            ],
+            "host": {
+              "alignment": "native",
+              "allocation": "excluded",
+              "batch_size": 256,
+              "clock": "std.perf.now_ns",
+              "layout": "structure-of-arrays",
+              "load_average_1min": 3.24853515625,
+              "machine": "arm64",
+              "output_validation": "all_lanes",
+              "packing": "excluded",
+              "python": "3.15.2",
+              "release": "27.2.0",
+              "scalar_chain_ns": 6000,
+              "simd": "none",
+              "system": "Darwin",
+              "threads": 1
+            }
+          },
+          "execution": null,
+          "gpu": null,
+          "implementation": "blood",
+          "label": "blood",
+          "mad_ns_per_operation": 0.00250244140625,
+          "median_ns_per_operation": 4.97686767578125,
+          "repository_revision": "2656d8972c9efb2f7203cea51f52f76ba4d2812f",
+          "sample_count": 15,
+          "samples_ns_per_operation": [
+            4.9769287109375,
+            4.9718017578125,
+            5.4652099609375,
+            5.4931640625,
+            5.28973388671875,
+            4.97686767578125,
+            4.9769287109375,
+            4.974365234375,
+            4.97186279296875,
+            4.97686767578125,
+            4.97186279296875,
+            4.974365234375,
+            4.974365234375,
+            4.974365234375,
+            5.0455322265625
+          ],
+          "status": "supported"
+        }
+      ],
+      "comparison_note": "compatible within recorded metadata",
+      "definition_id": "2a6e87e91e3eb7ff40690bccc50d457d0cf6baf20a87461b7c346a18cad1158f",
+      "environments_compatible": true,
+      "execution_contracts_compatible": true,
+      "ratio_compatible": true,
+      "ratios": [
+        {
+          "denominator": "blood",
+          "median_ratio": 0.7971449945426228,
+          "numerator": "rust"
+        }
+      ],
+      "workload_id": "batch_motor_composition/f64/n256/scalar_lane0"
+    },
+    {
+      "apparent_winner": {
+        "implementation": "rust",
+        "likely_reason": "batch size, structure-of-arrays layout, and SIMD amortization are likely contributors",
+        "scope": "this compatible run only"
+      },
+      "category": "optimization_variant",
+      "cells": [
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "cpp",
+          "label": "cpp",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "idris2",
+          "label": "idris2",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "capability_class": "equivalent_supported",
+          "cpu": null,
+          "dirty": true,
+          "dispersion": "unscaled median absolute deviation (MAD)",
+          "environment": {
+            "backend": "cpu-release",
+            "compiler": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+            "flags": [
+              "target: aarch64-apple-darwin",
+              "features: default",
+              "profile: release",
+              "codegen-units: 1",
+              "lto: fat",
+              "RUSTFLAGS: none"
+            ],
+            "host": {
+              "alignment": "native",
+              "allocation": "excluded",
+              "batch_size": 4096,
+              "clock": "std::time::Instant",
+              "layout": "structure-of-arrays",
+              "machine": "arm64",
+              "output_validation": "all_lanes",
+              "packing": "excluded",
+              "python": "3.15.2",
+              "release": "27.2.0",
+              "simd": "compiler-target",
+              "system": "Darwin",
+              "threads": 1
+            }
+          },
+          "execution": null,
+          "gpu": null,
+          "implementation": "rust",
+          "label": "rust",
+          "mad_ns_per_operation": 0.24920654296875,
+          "median_ns_per_operation": 6.55621337890625,
+          "repository_revision": "7b72e5f5595d89a7e453dbbe71b15217aa42ab7a",
+          "sample_count": 15,
+          "samples_ns_per_operation": [
+            6.79779052734375,
+            6.55621337890625,
+            6.29931640625,
+            6.2891845703125,
+            6.3070068359375,
+            6.73931884765625,
+            6.30694580078125,
+            6.87664794921875,
+            6.6680908203125,
+            6.4112548828125,
+            6.89697265625,
+            6.4443359375,
+            7.23779296875,
+            6.12896728515625,
+            6.6680908203125
+          ],
+          "status": "supported"
+        },
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "julia",
+          "label": "julia",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "capability_class": "equivalent_supported",
+          "cpu": null,
+          "dirty": false,
+          "dispersion": "unscaled median absolute deviation (MAD)",
+          "environment": {
+            "backend": "cpu-release",
+            "compiler": "blood 0.0.26 (#26b18274, store vintage #33f2e756)",
+            "flags": [
+              "profile: release",
+              "opt: 3",
+              "lto: thin",
+              "overflow: trap",
+              "cpu: default"
+            ],
+            "host": {
+              "alignment": "native",
+              "allocation": "excluded",
+              "batch_size": 4096,
+              "clock": "std.perf.now_ns",
+              "layout": "structure-of-arrays",
+              "load_average_1min": 3.24853515625,
+              "machine": "arm64",
+              "output_validation": "all_lanes",
+              "packing": "excluded",
+              "python": "3.15.2",
+              "release": "27.2.0",
+              "scalar_chain_ns": 6000,
+              "simd": "none",
+              "system": "Darwin",
+              "threads": 1
+            }
+          },
+          "execution": null,
+          "gpu": null,
+          "implementation": "blood",
+          "label": "blood",
+          "mad_ns_per_operation": 0.025390625,
+          "median_ns_per_operation": 7.26318359375,
+          "repository_revision": "2656d8972c9efb2f7203cea51f52f76ba4d2812f",
+          "sample_count": 15,
+          "samples_ns_per_operation": [
+            7.3115234375,
+            7.3038330078125,
+            7.25555419921875,
+            7.2530517578125,
+            7.23773193359375,
+            7.1995849609375,
+            7.281005859375,
+            7.76922607421875,
+            7.26318359375,
+            7.29119873046875,
+            7.24029541015625,
+            7.2962646484375,
+            7.258056640625,
+            7.23779296875,
+            7.27587890625
+          ],
+          "status": "supported"
+        }
+      ],
+      "comparison_note": "compatible within recorded metadata",
+      "definition_id": "521130976525c399d802f3eaa836c68a846e45ecb679b1a5465b6e508e7f4734",
+      "environments_compatible": true,
+      "execution_contracts_compatible": true,
+      "ratio_compatible": true,
+      "ratios": [
+        {
+          "denominator": "blood",
+          "median_ratio": 0.9026638655462185,
+          "numerator": "rust"
+        }
+      ],
+      "workload_id": "batch_motor_composition/f64/n4096/scalar_lane0"
+    },
+    {
+      "apparent_winner": {
+        "implementation": "rust",
+        "likely_reason": "batch size, structure-of-arrays layout, and SIMD amortization are likely contributors",
+        "scope": "this compatible run only"
+      },
+      "category": "optimization_variant",
+      "cells": [
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "cpp",
+          "label": "cpp",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "idris2",
+          "label": "idris2",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "capability_class": "equivalent_supported",
+          "cpu": null,
+          "dirty": true,
+          "dispersion": "unscaled median absolute deviation (MAD)",
+          "environment": {
+            "backend": "cpu-release",
+            "compiler": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+            "flags": [
+              "target: aarch64-apple-darwin",
+              "features: default",
+              "profile: release",
+              "codegen-units: 1",
+              "lto: fat",
+              "RUSTFLAGS: none"
+            ],
+            "host": {
+              "alignment": "native",
+              "allocation": "excluded",
+              "batch_size": 16,
+              "clock": "std::time::Instant",
+              "layout": "structure-of-arrays",
+              "machine": "arm64",
+              "output_validation": "all_lanes",
+              "packing": "excluded",
+              "python": "3.15.2",
+              "release": "27.2.0",
+              "simd": "compiler-target",
+              "system": "Darwin",
+              "threads": 1
+            }
+          },
+          "execution": null,
+          "gpu": null,
+          "implementation": "rust",
+          "label": "rust",
+          "mad_ns_per_operation": 0.0025634765625,
+          "median_ns_per_operation": 1.03759765625,
+          "repository_revision": "7b72e5f5595d89a7e453dbbe71b15217aa42ab7a",
+          "sample_count": 15,
+          "samples_ns_per_operation": [
+            1.05029296875,
+            1.03759765625,
+            1.04010009765625,
+            1.03759765625,
+            1.0350341796875,
+            1.03759765625,
+            1.0401611328125,
+            1.0401611328125,
+            1.03759765625,
+            1.0350341796875,
+            1.04266357421875,
+            1.04266357421875,
+            1.03759765625,
+            1.03253173828125,
+            1.03759765625
+          ],
+          "status": "supported"
+        },
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "julia",
+          "label": "julia",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "capability_class": "equivalent_supported",
+          "cpu": null,
+          "dirty": false,
+          "dispersion": "unscaled median absolute deviation (MAD)",
+          "environment": {
+            "backend": "cpu-release",
+            "compiler": "blood 0.0.26 (#26b18274, store vintage #33f2e756)",
+            "flags": [
+              "profile: release",
+              "opt: 3",
+              "lto: thin",
+              "overflow: trap",
+              "cpu: default"
+            ],
+            "host": {
+              "alignment": "native",
+              "allocation": "excluded",
+              "batch_size": 16,
+              "clock": "std.perf.now_ns",
+              "layout": "structure-of-arrays",
+              "load_average_1min": 3.24853515625,
+              "machine": "arm64",
+              "output_validation": "all_lanes",
+              "packing": "excluded",
+              "python": "3.15.2",
+              "release": "27.2.0",
+              "scalar_chain_ns": 6000,
+              "simd": "none",
+              "system": "Darwin",
+              "threads": 1
+            }
+          },
+          "execution": null,
+          "gpu": null,
+          "implementation": "blood",
+          "label": "blood",
+          "mad_ns_per_operation": 0.0126953125,
+          "median_ns_per_operation": 1.14691162109375,
+          "repository_revision": "2656d8972c9efb2f7203cea51f52f76ba4d2812f",
+          "sample_count": 15,
+          "samples_ns_per_operation": [
+            1.1444091796875,
+            1.14190673828125,
+            1.141845703125,
+            1.21051025390625,
+            1.25634765625,
+            1.22576904296875,
+            1.13677978515625,
+            1.14691162109375,
+            1.13934326171875,
+            1.13421630859375,
+            1.1444091796875,
+            1.25628662109375,
+            1.2537841796875,
+            1.6632080078125,
+            1.28936767578125
+          ],
+          "status": "supported"
+        }
+      ],
+      "comparison_note": "compatible within recorded metadata",
+      "definition_id": "ffdd92bd647a4d3bb83c1ebfc101ae959ce326107fa6c5bbaa819f3d3b209213",
+      "environments_compatible": true,
+      "execution_contracts_compatible": true,
+      "ratio_compatible": true,
+      "ratios": [
+        {
+          "denominator": "blood",
+          "median_ratio": 0.9046884146665957,
+          "numerator": "rust"
+        }
+      ],
+      "workload_id": "batch_point_transform/f64/n16/e1_lane0"
+    },
+    {
+      "apparent_winner": {
+        "implementation": "blood",
+        "likely_reason": "batch size, structure-of-arrays layout, and SIMD amortization are likely contributors",
+        "scope": "this compatible run only"
+      },
+      "category": "optimization_variant",
+      "cells": [
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "cpp",
+          "label": "cpp",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "idris2",
+          "label": "idris2",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "capability_class": "equivalent_supported",
+          "cpu": null,
+          "dirty": true,
+          "dispersion": "unscaled median absolute deviation (MAD)",
+          "environment": {
+            "backend": "cpu-release",
+            "compiler": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+            "flags": [
+              "target: aarch64-apple-darwin",
+              "features: default",
+              "profile: release",
+              "codegen-units: 1",
+              "lto: fat",
+              "RUSTFLAGS: none"
+            ],
+            "host": {
+              "alignment": "native",
+              "allocation": "excluded",
+              "batch_size": 256,
+              "clock": "std::time::Instant",
+              "layout": "structure-of-arrays",
+              "machine": "arm64",
+              "output_validation": "all_lanes",
+              "packing": "excluded",
+              "python": "3.15.2",
+              "release": "27.2.0",
+              "simd": "compiler-target",
+              "system": "Darwin",
+              "threads": 1
+            }
+          },
+          "execution": null,
+          "gpu": null,
+          "implementation": "rust",
+          "label": "rust",
+          "mad_ns_per_operation": 6.103515625e-05,
+          "median_ns_per_operation": 1.09356689453125,
+          "repository_revision": "7b72e5f5595d89a7e453dbbe71b15217aa42ab7a",
+          "sample_count": 15,
+          "samples_ns_per_operation": [
+            1.09356689453125,
+            1.0960693359375,
+            1.09356689453125,
+            1.0960693359375,
+            1.0960693359375,
+            1.09356689453125,
+            1.09100341796875,
+            1.093505859375,
+            1.09356689453125,
+            1.093505859375,
+            1.0986328125,
+            1.0960693359375,
+            1.09356689453125,
+            1.09100341796875,
+            1.093505859375
+          ],
+          "status": "supported"
+        },
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "julia",
+          "label": "julia",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "capability_class": "equivalent_supported",
+          "cpu": null,
+          "dirty": false,
+          "dispersion": "unscaled median absolute deviation (MAD)",
+          "environment": {
+            "backend": "cpu-release",
+            "compiler": "blood 0.0.26 (#26b18274, store vintage #33f2e756)",
+            "flags": [
+              "profile: release",
+              "opt: 3",
+              "lto: thin",
+              "overflow: trap",
+              "cpu: default"
+            ],
+            "host": {
+              "alignment": "native",
+              "allocation": "excluded",
+              "batch_size": 256,
+              "clock": "std.perf.now_ns",
+              "layout": "structure-of-arrays",
+              "load_average_1min": 3.24853515625,
+              "machine": "arm64",
+              "output_validation": "all_lanes",
+              "packing": "excluded",
+              "python": "3.15.2",
+              "release": "27.2.0",
+              "scalar_chain_ns": 6000,
+              "simd": "none",
+              "system": "Darwin",
+              "threads": 1
+            }
+          },
+          "execution": null,
+          "gpu": null,
+          "implementation": "blood",
+          "label": "blood",
+          "mad_ns_per_operation": 0.007568359375,
+          "median_ns_per_operation": 0.63067626953125,
+          "repository_revision": "2656d8972c9efb2f7203cea51f52f76ba4d2812f",
+          "sample_count": 15,
+          "samples_ns_per_operation": [
+            0.64599609375,
+            0.64593505859375,
+            0.63580322265625,
+            0.63836669921875,
+            0.63323974609375,
+            0.6307373046875,
+            0.6307373046875,
+            0.63067626953125,
+            0.628173828125,
+            0.62310791015625,
+            0.623046875,
+            0.623046875,
+            0.62310791015625,
+            0.6256103515625,
+            0.6204833984375
+          ],
+          "status": "supported"
+        }
+      ],
+      "comparison_note": "compatible within recorded metadata",
+      "definition_id": "7099490d7687320fb7d3a8f70e57e0c5e6bd8b38a109dc330172a4c90d230156",
+      "environments_compatible": true,
+      "execution_contracts_compatible": true,
+      "ratio_compatible": true,
+      "ratios": [
+        {
+          "denominator": "blood",
+          "median_ratio": 1.7339591599729023,
+          "numerator": "rust"
+        }
+      ],
+      "workload_id": "batch_point_transform/f64/n256/e1_lane0"
+    },
+    {
+      "apparent_winner": {
+        "implementation": "rust",
+        "likely_reason": "batch size, structure-of-arrays layout, and SIMD amortization are likely contributors",
+        "scope": "this compatible run only"
+      },
+      "category": "optimization_variant",
+      "cells": [
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "cpp",
+          "label": "cpp",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "idris2",
+          "label": "idris2",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "capability_class": "equivalent_supported",
+          "cpu": null,
+          "dirty": true,
+          "dispersion": "unscaled median absolute deviation (MAD)",
+          "environment": {
+            "backend": "cpu-release",
+            "compiler": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+            "flags": [
+              "target: aarch64-apple-darwin",
+              "features: default",
+              "profile: release",
+              "codegen-units: 1",
+              "lto: fat",
+              "RUSTFLAGS: none"
+            ],
+            "host": {
+              "alignment": "native",
+              "allocation": "excluded",
+              "batch_size": 4096,
+              "clock": "std::time::Instant",
+              "layout": "structure-of-arrays",
+              "machine": "arm64",
+              "output_validation": "all_lanes",
+              "packing": "excluded",
+              "python": "3.15.2",
+              "release": "27.2.0",
+              "simd": "compiler-target",
+              "system": "Darwin",
+              "threads": 1
+            }
+          },
+          "execution": null,
+          "gpu": null,
+          "implementation": "rust",
+          "label": "rust",
+          "mad_ns_per_operation": 0.0025634765625,
+          "median_ns_per_operation": 1.16473388671875,
+          "repository_revision": "7b72e5f5595d89a7e453dbbe71b15217aa42ab7a",
+          "sample_count": 15,
+          "samples_ns_per_operation": [
+            1.12664794921875,
+            1.15966796875,
+            1.16473388671875,
+            1.16473388671875,
+            1.17236328125,
+            1.15966796875,
+            1.16473388671875,
+            1.164794921875,
+            1.1697998046875,
+            1.16729736328125,
+            1.16473388671875,
+            1.17242431640625,
+            1.15716552734375,
+            1.16473388671875,
+            1.16473388671875
+          ],
+          "status": "supported"
+        },
+        {
+          "gap": {
+            "algorithm_portability": "Do not port for timing until the environment or canonical oracle is satisfied.",
+            "classification": "blocked_validation_or_environment",
+            "required_work": "restore the toolchain/checkout or adapt the existing API and pass the full oracle",
+            "tradeoffs": "correctness risk first; added adapter and maintenance work"
+          },
+          "implementation": "julia",
+          "label": "julia",
+          "reason": "no adapter evidence in this run",
+          "status": "blocked"
+        },
+        {
+          "capability_class": "equivalent_supported",
+          "cpu": null,
+          "dirty": false,
+          "dispersion": "unscaled median absolute deviation (MAD)",
+          "environment": {
+            "backend": "cpu-release",
+            "compiler": "blood 0.0.26 (#26b18274, store vintage #33f2e756)",
+            "flags": [
+              "profile: release",
+              "opt: 3",
+              "lto: thin",
+              "overflow: trap",
+              "cpu: default"
+            ],
+            "host": {
+              "alignment": "native",
+              "allocation": "excluded",
+              "batch_size": 4096,
+              "clock": "std.perf.now_ns",
+              "layout": "structure-of-arrays",
+              "load_average_1min": 3.24853515625,
+              "machine": "arm64",
+              "output_validation": "all_lanes",
+              "packing": "excluded",
+              "python": "3.15.2",
+              "release": "27.2.0",
+              "scalar_chain_ns": 6000,
+              "simd": "none",
+              "system": "Darwin",
+              "threads": 1
+            }
+          },
+          "execution": null,
+          "gpu": null,
+          "implementation": "blood",
+          "label": "blood",
+          "mad_ns_per_operation": 0.01776123046875,
+          "median_ns_per_operation": 1.22833251953125,
+          "repository_revision": "2656d8972c9efb2f7203cea51f52f76ba4d2812f",
+          "sample_count": 15,
+          "samples_ns_per_operation": [
+            1.373291015625,
+            1.35040283203125,
+            1.360595703125,
+            1.36309814453125,
+            1.35296630859375,
+            1.24609375,
+            1.2232666015625,
+            1.220703125,
+            1.2181396484375,
+            1.22833251953125,
+            1.21051025390625,
+            1.21820068359375,
+            1.21307373046875,
+            1.2054443359375,
+            1.22833251953125
+          ],
+          "status": "supported"
+        }
+      ],
+      "comparison_note": "compatible within recorded metadata",
+      "definition_id": "dd502a7087eaf9eb321191bb664f2514bae6b63cc7123bb5a31e34dfe89e565c",
+      "environments_compatible": true,
+      "execution_contracts_compatible": true,
+      "ratio_compatible": true,
+      "ratios": [
+        {
+          "denominator": "blood",
+          "median_ratio": 0.948223602484472,
+          "numerator": "rust"
+        }
+      ],
+      "workload_id": "batch_point_transform/f64/n4096/e1_lane0"
+    }
+  ]
+}
