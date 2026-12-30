@@ -155,6 +155,12 @@ class BloodAdapterTests(unittest.TestCase):
         self.assertNotEqual(Path(export), checkout)
         make, _ = fake.command(lambda command: command[0] == "make")
         self.assertEqual(make, ["make", "-C", export, "bench-build", "BLOOD=/fixture/bin/blood"])
+        version, version_options = fake.command(lambda command: command[1:] == ["--version"])
+        self.assertEqual(version, ["/fixture/bin/blood", "--version"])
+        # Read from within the export, so the shim resolves the member's toolchain pin.
+        self.assertEqual(Path(version_options["cwd"]), Path(export))
+        commands = [command for command, _ in fake.calls]
+        self.assertLess(commands.index(tar), commands.index(version))
         runner, runner_options = fake.command(lambda command: command[0].endswith("bench/contract_main"))
         self.assertEqual(runner, [
             str(Path(export) / "bench/contract_main"), "--profile", "smoke",

@@ -44,7 +44,9 @@ never builds in the checkout:
    unset.
 4. It runs the result, `bench/contract_main`, with `--profile`,
    `--revision`, `--dirty` and `--compiler`. The compiler is the first line
-   of `blood --version`.
+   of `blood --version`, read from within the exported package so the
+   member's toolchain pin (`package.blood` `toolchain:`) applies, as it does
+   to the build.
 
 The runner prints a `gafro-benchmark-result/v1` bundle on stdout and its
 progress on stderr. The two streams are kept separate, and both are

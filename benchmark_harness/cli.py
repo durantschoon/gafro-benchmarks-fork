@@ -327,8 +327,6 @@ def benchmark_blood(args: argparse.Namespace, root: Path, manifest: dict[str, ob
     revision, dirty = repository_identity(implementation_path)
     if dirty:
         raise SystemExit(f"{BLOOD_DIRTY_REASON}: {implementation_path}")
-    version_output = subprocess.run([executable, "--version"], check=True, text=True, capture_output=True).stdout
-    version = next((line.strip() for line in version_output.splitlines() if line.strip()), "blood unknown")
     with tempfile.TemporaryDirectory(prefix="gafro-benchmark-blood-") as directory:
         export = Path(directory) / "gafro-blood"
         export.mkdir()
@@ -336,6 +334,11 @@ def benchmark_blood(args: argparse.Namespace, root: Path, manifest: dict[str, ob
         subprocess.run(["tar", "-x", "-C", str(export)], input=archive.stdout, check=True)
         if not (export / "bench/contract_main.blood").is_file():
             raise SystemExit(f"gafro-blood checkout has no contract runner: {implementation_path / 'bench/contract_main.blood'}")
+        # The ``blood`` shim resolves the toolchain from the nearest package
+        # pin (``package.blood`` ``toolchain:``), so the version is read from
+        # within the export: the pin the build uses, not the default toolchain.
+        version_output = subprocess.run([executable, "--version"], cwd=export, check=True, text=True, capture_output=True).stdout
+        version = next((line.strip() for line in version_output.splitlines() if line.strip()), "blood unknown")
         subprocess.run(["make", "-C", str(export), "bench-build", f"BLOOD={executable}"], check=True)
         completed = subprocess.run(
             [
