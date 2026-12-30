@@ -1,0 +1,6 @@
+{
+  "machine": "arm64",
+  "python": "3.15.2",
+  "release": "27.2.0",
+  "system": "Darwin"
+}

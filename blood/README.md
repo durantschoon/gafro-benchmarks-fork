@@ -40,8 +40,10 @@ never builds in the checkout:
 2. It writes `git archive HEAD` into a temporary directory.
 3. It runs the member's own `make bench-build` there, passing the resolved
    executable as `BLOOD=`. This keeps the build flags the member's. Today they
-   are `blood build gafro.bench.main --release --opt 3`, with `BLOOD_CPU`
-   unset.
+   are `--release --opt 3 --lto thin` by default, with `BLOOD_CPU` unset.
+   `BLOOD_LTO` chooses the link-time optimisation: `thin` by default, `off`
+   and `full` the other values, each recorded in the row's
+   `implementation.flags` (`lto: thin`, `lto: off`, `lto: full`).
 4. It runs the result, `bench/contract_main`, with `--profile`,
    `--revision`, `--dirty` and `--compiler`. The compiler is the first line
    of `blood --version`, read from within the exported package so the
@@ -52,7 +54,11 @@ The runner prints a `gafro-benchmark-result/v1` bundle on stdout and its
 progress on stderr. The two streams are kept separate, and both are
 preserved in the run directory. Each row declares its own flags in
 `implementation.flags`, plus `host.system` and `host.machine` from the
-runner's own process.
+runner's own process. Each row's `host` object also carries
+`load_average_1min`, the 1-minute load when the runner starts, and
+`scalar_chain_ns`, a scalar-chain calibration timed before the first row,
+whose figure tells a run on a performance core from one on an efficiency
+core.
 
 ## A dirty checkout is refused
 
